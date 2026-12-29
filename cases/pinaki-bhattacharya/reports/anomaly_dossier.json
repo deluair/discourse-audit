@@ -1,0 +1,2580 @@
+{
+  "case": "pinaki-bhattacharya",
+  "speaker": "Pinaki Bhattacharya",
+  "counts": {
+    "total_bn_segments_scanned": 5762,
+    "mobilization_candidates": 163,
+    "delegitimization_candidates": 78,
+    "conspiratorial_candidates": 23,
+    "prediction_candidates": 61
+  },
+  "top_mobilization_segments": [
+    {
+      "video_id": "pgOLLX07s0s",
+      "upload_date": null,
+      "title": "Is Tareque's time up? Where is Bangladesh heading? Pinaki Bhattacharya || The Untold",
+      "view_count": 2700000,
+      "start_s": 414.24,
+      "timestamp": "06:54",
+      "url": "https://youtu.be/pgOLLX07s0s?t=414",
+      "quote_bn": "মাসুম বাচ্চা একেবারে! বিএনপির এমপির বাসায় আগুন দিছে লুট, করছে এমনি এমনি আগুন লাগিছে! আর থানায় আগুন দেওয়ার ঘটনা শেষ লাইনে লিখেছে, আগুন দিয়েছে একদল লোক; আসলে লেখার ইচ্ছা ছিল, আগুন দিছে একদল ভদ্রলোক, একদল বিপ্লবী। পারে নাই। পোলাগুলার অফিসে কেন ক্ষুব্ধ জনতা আগুন",
+      "auto_en": "",
+      "score": 12,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "আগুন": 6
+        }
+      },
+      "entities": [
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "rTcprWQhJEY",
+      "upload_date": null,
+      "title": "Is Hasina dead? Pinaki Bhattacharya || The Untold",
+      "view_count": 2200000,
+      "start_s": 527.92,
+      "timestamp": "08:47",
+      "url": "https://youtu.be/rTcprWQhJEY?t=527",
+      "quote_bn": "পলায় নাই। আর্মির সাথে যুদ্ধ করছে, পুলিশের সাথে যুদ্ধ করছে, রবের সাথে যুদ্ধ করছে, বিজেপির সাথে যুদ্ধ করছে। ওরা তো জীবন দেওয়ার জন্য নাম ছিল রাস্তায়, অকাতরে জীবন দিছেও। একটারে গুলি করি, একটাই যায়, বাকিগুলো যায় নাই? শোনেন নাই, আবার শোনান। >> গুলি করে করে লাশ নামানো লাগছে কিন্তু একটা হয় একটা একটাই যায় স্যার বাকি ডিজাইন",
+      "auto_en": "",
+      "score": 10,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 4,
+          "রাস্তায়": 1
+        }
+      },
+      "entities": [
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "2j12fAAVjak",
+      "upload_date": null,
+      "title": "তারুন্যের কাছে হাসিনার লজ্জাজনক পরাজয় || Pinaki Bhattacharya || The Untold",
+      "view_count": 1500000,
+      "start_s": 102.32,
+      "timestamp": "01:42",
+      "url": "https://youtu.be/2j12fAAVjak?t=102",
+      "quote_bn": "চারিদিকে আগুন টেলিভিশন ভবনে যখন আগুন লাগানো হইলো দমকন কর্মীরা আছে তাদের ঢুকতে দেবে না তাদের গাড়িতেও নাকি আগুন দেওয়া হয়েছে পুলিশরা কাউরে ঢুকতে দেবে না আগুন নাকি দাউ দাও করে জ্বলছে তো সেজন্য বলছে যে হেলিকপ্টার পাঠাইছি সেজন্য পানি ছিটানোর জন্যে কারণ অনেক ভবনে আগুন দেওয়ার পরে ছাদে যেয়ে নাকি হাহাকার করছে",
+      "auto_en": "",
+      "score": 10,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "আগুন": 5
+        }
+      },
+      "entities": [
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "3AD4cqkD8QU",
+      "upload_date": null,
+      "title": "Ghazwatul Hind has begun || Pinaki Bhattacharya || The Untold",
+      "view_count": 1200000,
+      "start_s": 158.64,
+      "timestamp": "02:38",
+      "url": "https://youtu.be/3AD4cqkD8QU?t=158",
+      "quote_bn": "টার্মটাকে ধরেও ভারতের মুসলমানদের সন্দেহের চোখে দেখার সুযোগটাকে সৃষ্টি করা হয়। কিন্তু এটা কি আক্ষরিক অর্থের যুদ্ধ নাকি প্রতীকী যুদ্ধ? সে যুদ্ধ কি শুরু হয়েছে? আর যদি শুরু হয় তাহলে কিভাবে শুরু হয়েছে? আর এই যুদ্ধের পরিণতি বা কি? আমার মনে হয় এ লড়াই শুরু হয়েছে। আর",
+      "auto_en": "",
+      "score": 10,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 4,
+          "লড়াই": 1
+        }
+      },
+      "entities": [
+        "india_delhi",
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "BHia6WVDR8Y",
+      "upload_date": null,
+      "title": "Will Iran be defeated? Pinaki Bhattacharya || The Untold",
+      "view_count": 2600000,
+      "start_s": 466.16,
+      "timestamp": "07:46",
+      "url": "https://youtu.be/BHia6WVDR8Y?t=466",
+      "quote_bn": "খমিনি আপসীন ছিলেন তিনি আমেরিকা সোভিয়েত দুই শক্তিকে গ্রেট শয়তান বলছিলেন। এর ফলে ইরাক ইউনান যুদ্ধের সময় আমেরিকা সোভিয়েত ইউনিয়ন আরব রাষ্ট্র অনেকেই ইরাককে সাহায্য দেয়। সেজন্যই যুদ্ধটা দীর্ঘ হয়। তবুও ইরান রাষ্ট্র হিসেবে ভেঙ্গা পড়েনি। বরং দীর্ঘ যুদ্ধ তাকে আরো যুদ্ধ সহনশীল রাষ্ট্রে পরিণত করছে। এই আক্রমণ ইরানকে",
+      "auto_en": "",
+      "score": 9,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "শয়তান": 1
+        },
+        "mobilization_urgency": {
+          "যুদ্ধ": 4
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "xOIMHBQ3OLs",
+      "upload_date": null,
+      "title": "বিএনপিকে ক্ষমতায় আসতে দেয়া যাবেনা || Pinaki Bhattacharya || The Untold",
+      "view_count": 3300000,
+      "start_s": 858.0,
+      "timestamp": "14:18",
+      "url": "https://youtu.be/xOIMHBQ3OLs?t=858",
+      "quote_bn": "ব্যবসায়ী কাজী সাহাদের জেম কন্ট্রি তাই না হিসাবটা কি বলে হিসাব তো পাক্কা হিসাব আপনি নিয়ে আসতে পারেন এখনো নিয়ে আসতে পারেন হিসাব তো সরকারের কাছেই আছে তো খাম্বাকি খাবাকি প্রভুপাদ তোর পাছায় ঢুকাইছে খাম্বা বেচলো আওয়ামী লীগ আর প্রভুদের পশ্চাতে ঢুকলো বিএনপির খাম্বা",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "হিসাব": 4
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "sz-vJ81al4M",
+      "upload_date": "20261106",
+      "title": "মুসলমানরা ট্রাম্পরে হারায় নাই, তাইলে কারা? Pinaki Bhattacharya || The Untold",
+      "view_count": 849892,
+      "start_s": 187.09,
+      "timestamp": "03:07",
+      "url": "https://youtu.be/sz-vJ81al4M?t=187",
+      "quote_bn": "কেন হারছি সবাই জানে আমরা হারছি যুদ্ধের কারণে যুদ্ধ মানে ইরানের যুদ্ধ যুদ্ধ শুরুর আগে এক গ্যালন পেট্রোলের দাম ছিল দুই ডলার 98 সেন্ট অক্টোবরের মাঝামাঝি সেটা চার ডলার 33 সেন্ট 45% বেশি ডিজেল বাড়ছে 68% সেপ্টেম্বরে রেকর্ড সুইসে ডিজেলের দাম",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 4
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "ChkLGU_WR6A",
+      "upload_date": null,
+      "title": "Awami League's arrogance will end tomorrow || Pinaki Bhattacharya || The Untold",
+      "view_count": 745000,
+      "start_s": 76.16,
+      "timestamp": "01:16",
+      "url": "https://youtu.be/ChkLGU_WR6A?t=76",
+      "quote_bn": "সংসদের জরুরি বৈঠক ডাইকা জুলাই সনদ আর গণভোটের রায় পাশ করেন। গ্যারান্টি দিলাম কালকে সব থাইমা যাবে। এটা করলে এই লড়াই আমাদের লড়াই হবে। আপনাদের ক্ষমতায় রাখার দায় আমাদের নাই। আপনার লড়াই আর আমার লড়াই এক হবে যদি ঐক্যের ভিত্তি হয় জুলাই সনদ আর গণভোট। তারপরে জাতীয় সরকার করেন, নতুন সংবিধান",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "লড়াই": 4
+        }
+      },
+      "entities": [
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "rDDnrhWREtI",
+      "upload_date": null,
+      "title": "Bangladesh's National Anthem Must Be Changed || Pinaki Bhattacharya || The Untold",
+      "view_count": 687000,
+      "start_s": 186.08,
+      "timestamp": "03:06",
+      "url": "https://youtu.be/rDDnrhWREtI?t=186",
+      "quote_bn": "চায়। তখন নবাবের বিরুদ্ধে কেউ কিছু বললেই গর্দান যাইত। পলাশীর যুদ্ধের লেগেছি যুদ্ধের সাথে সাথেই নির্ধারিত হয় নাই। ইতিহাসে সেটা অনেক পরে নির্ধারণ করছে। আওয়ামী বাং প্রগতিশীল হচ্ছে ইতিহাসের আসল মীরজাফর। রায় দুর্লভ ইয়ার লতিফ জগৎশেখ। মীরজাফর পলাশীর যুদ্ধের পর নিজের গতিতে বসার জন্য লর্ড ক্লাইভের সাথে দেখা করতে",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "মীরজাফর": 2
+        },
+        "mobilization_urgency": {
+          "যুদ্ধ": 3
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "rDDnrhWREtI",
+      "upload_date": null,
+      "title": "Bangladesh's National Anthem Must Be Changed || Pinaki Bhattacharya || The Untold",
+      "view_count": 687000,
+      "start_s": 1335.92,
+      "timestamp": "22:15",
+      "url": "https://youtu.be/rDDnrhWREtI?t=1335",
+      "quote_bn": "লড়াই শুধু গান বদলের না এটা ইতিহাস পুনরুদ্ধারের লড়াই বঙ্গভঙ্গ রদ আন্দোলনের চক্রান্ত উন্মোচনের লড়াই ভাঙ্গ প্রগতিশীলদের চাপানো ন্যাশনাল ভ্যালুজের মুখস ছিড়ে ফেলার সংগ্রাম এখনই সময় আসছে রঠাল লেখা ইতিহাসের বদলে নিজের কলমে নিজের ইতিহাস লেখার নিজের কলমে নিজের জাতীয়",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "লড়াই": 3,
+          "সংগ্রাম": 1
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "uCcKy_WkArM",
+      "upload_date": null,
+      "title": "How to Make Our Military Invincible? Pinaki Bhattacharya || The Untold",
+      "view_count": 687000,
+      "start_s": 255.6,
+      "timestamp": "04:15",
+      "url": "https://youtu.be/uCcKy_WkArM?t=255",
+      "quote_bn": "যুদ্ধ শুরু হয়। ডক ফাইট শুরু হয়। তাইলে আজকের যুগে বিমান যুদ্ধ কেমনে হয়? ডকফাইট কইরা? না। বর্তমান যুগে বিমান যুদ্ধ হয় বিয়ন্ড ভিজুয়াল রেঞ্জে। যেটাকে সংক্ষেপে বলা হয় বিভিআর। এটা মনে রাইখেন পরে এই টার্মটা উচ্চারণ করব। অর্থাৎ যুদ্ধ দৃষ্টি সীমার",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 4
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "q6k54jmG-xk",
+      "upload_date": "20261021",
+      "title": "বনলতা সেন কেন কোনো প্রেমের কবিতা না || Pinaki Bhattacharya || The Untold",
+      "view_count": 609023,
+      "start_s": 1201.2,
+      "timestamp": "20:01",
+      "url": "https://youtu.be/q6k54jmG-xk?t=1201",
+      "quote_bn": "পারে। তাহলে এলাপটা একটু গুছায়ে বলি। মানে ইলিয়াড হল একেলিসের ক্রু। যুদ্ধের মাঝখানের গল্প। ইলিডা পাই কাঠের ঘোড়া আর ট্রয়ের পতন। যুদ্ধের শেষ। আর ওডিসি হইল যুদ্ধ শেষ করে ঘরে ফেরার গল্প। ট্রয়ের পুরো ছবিটা পাইতে হলে তিনটাই পড়তে হবে। আর এই তিনটার মধ্যে ওডিসি এই যে ঘরে ফেরার গল্পটাই আজকার দুনিয়ার সবচেয়ে বেশি ফিট",
+      "auto_en": "So let me clarify the matter a little. I mean, the Iliad is Achilles' crew. A story in the middle of war. The Iliad finds the wooden horse and the fall of Troy. The end of the war. And the Odyssey is the story of returning home after the war. To get the full picture of Troy, you have to read all three. And of these three, the Odyssey, the story of returning home, is the one that fits the most in today's world. Two fa",
+      "score": 8,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 3,
+          "শেষ করে": 1
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "2j12fAAVjak",
+      "upload_date": null,
+      "title": "তারুন্যের কাছে হাসিনার লজ্জাজনক পরাজয় || Pinaki Bhattacharya || The Untold",
+      "view_count": 1500000,
+      "start_s": 457.68,
+      "timestamp": "07:37",
+      "url": "https://youtu.be/2j12fAAVjak?t=457",
+      "quote_bn": "দেশের সম্পদ রক্ষার্থে আমরা নিয়োজিত হয়েছি এবং আমাদের সম্মানীয় সেনাবাহিনীর প্রধানের নির্দেশে আমরা এই দুর্বিত্রকে সমূলে উৎপাদন মানে নির্মূল করার জন্য যা করা প্রয়োজন আমরা সেটা করছি নির্মূল শব্দটার সাথে আপনারা পরিচিত না এটা আওয়ামী ন্যারেটিভের শব্দ 71 এর ঘাতক দালাল নির্মূল কমিটি এর পরিচয় পরে আসতেছি",
+      "auto_en": "",
+      "score": 7,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "দালাল": 1
+        },
+        "mobilization_urgency": {
+          "নির্মূল": 3
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "jk6Y0il5k0Y",
+      "upload_date": null,
+      "title": "What gift is coming for Hasina's army? Pinaki Bhattacharya || The Untold",
+      "view_count": 6200000,
+      "start_s": 362.92,
+      "timestamp": "06:02",
+      "url": "https://youtu.be/jk6Y0il5k0Y?t=362",
+      "quote_bn": "ফাইজলামিন দেখ এই যে ছাত্রলীগ পুলিশের সাথে রাস্তায় রাস্তায় গুন্ডামি করেছে আর পুলিশ পাহারা দিচ্ছে এরা দুষ্কৃতিকারী না রাস্তা রাস্তায় অস্ত্র হাতে কারফিউ এর মধ্যে ছাত্রলীগের টহলের ভিডিও আছে এগুলো দেবো আস্তে আস্তে ফাইজলামি করো জনগণের",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "রাস্তায়": 3
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "HUzOh-9PY58",
+      "upload_date": null,
+      "title": "Dr. Yunus's Government on the Path to Failure || Pinaki Bhattacharya || The Untold",
+      "view_count": 5900000,
+      "start_s": 413.12,
+      "timestamp": "06:53",
+      "url": "https://youtu.be/HUzOh-9PY58?t=413",
+      "quote_bn": "হইতেছে পিছের লাঠিটা ছাত্রদের সাথে জনতাও নামছিল ব্যাপকভাবে নামছিল শুধু বিশ্ববিদ্যালয়ের ছাত্র না মাদ্রাসার ছাত্ররা নামছিল শহীদ হইছে কাতারে কাতারে কে নামে নাই রিক্সাওয়ালা গার্মেন্ট সরকার জামাত বিএনপি হেফাজতের কর্মীরা আবু সাঈদকে শিবিরে সাথী তো গত 15 বছর ধরে যারা লড়াই করছে তাদের রক্ত অশ্রু কান্নার উপরে দাঁড়িয়ে আছে এই লড়াই এ লড়াই দাঁড়ায়",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "লড়াই": 3
+        }
+      },
+      "entities": [
+        "bnp_tarique",
+        "jamaat_islamist"
+      ]
+    },
+    {
+      "video_id": "pgOLLX07s0s",
+      "upload_date": null,
+      "title": "Is Tareque's time up? Where is Bangladesh heading? Pinaki Bhattacharya || The Untold",
+      "view_count": 2700000,
+      "start_s": 1011.6,
+      "timestamp": "16:51",
+      "url": "https://youtu.be/pgOLLX07s0s?t=1011",
+      "quote_bn": "ইতিহাস যখন বলতে হবে, তখন আমি কার সাথে, আমি হাবার সাথে যুদ্ধ করছি, আমরা রাজা যুদ্ধ করছি, তাই আমরা এখানে আসছি। >> দেখেছেন রাজাকারের বিরুদ্ধে নাকি যুদ্ধ করেছে শুনেন এখন কি বলে শুনেন আমার কষ্ট লাগে এখানে এত 10 মিনিট আট মিনিট বক্তব্য হয় কিন্তু আওয়ামীলীগ নিয়ে মাত্র 20 সেকেন্ড 40 সেকেন্ড দুই মিনিট আলাপ হয়",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 3
+        }
+      },
+      "entities": [
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "l1qGSNUrMTU",
+      "upload_date": null,
+      "title": "ডাকসুতে শিবিরের ভূমিকম্প! বিএনপি কী শেষ? Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 644.4,
+      "timestamp": "10:44",
+      "url": "https://youtu.be/l1qGSNUrMTU?t=644",
+      "quote_bn": "রাস্তা হয়ে ওঠে আর কখন হয় না সে হিসাবটা জানতে হবে আপনি যদি বিজয়কে ক্ষমতা পর্যন্ত নিয়ে যাইতে চান প্রত্যেকটা পদক্ষেপ এখন হিসাব কইরা মাইপা ফেলতে হবে আমি বিজয়ের আনন্দে আত্মহারা হইতে নিষেধ করছি কারণ আগামীকাল থেকাই শত্রুরা বিপুল বিক্রমে ঝাপায় পড়বে আমাদের উপরে প্রচুর টাকা পয়সা নিয়া বাজেট নিয়া পুরা",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "হিসাব": 2,
+          "আগামীকাল": 1
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "KEJF8c8EgB4",
+      "upload_date": null,
+      "title": "ইলন মাস্কের সাথে ইউনুসের বৈঠক || কিন্তু মোদির সাথে শুধু সৌজন্য সাক্ষাৎ! Pinaki Bhattacharya",
+      "view_count": 1600000,
+      "start_s": 242.08,
+      "timestamp": "04:02",
+      "url": "https://youtu.be/KEJF8c8EgB4?t=242",
+      "quote_bn": "শুরু হয়ে গেছে এই যুদ্ধে এখন আমাদেরকে স্বাধীন করবার পালা অস্ত্র হাতে নামতে হবে এখানে গেরিলা যুদ্ধ করতে হবে এখানে আমাদেরকে ট্রেনিং নিতে হবে দেখেছেন যুদ্ধ করবি গেরিলা যুদ্ধ করবি আবার তীর্থভূমি বাঁচাইতে আসলোনি বুঝলামইনি সাহস আছে কি আছে আর জীবনে মইরা গেলে হাড্ডি ছিড়া গেলে",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 3
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "QsJGwuRvV98",
+      "upload_date": null,
+      "title": "Is Barrister Fuad's Life in Danger? Pinaki Bhattacharya || The Untold",
+      "view_count": 1500000,
+      "start_s": 1117.68,
+      "timestamp": "18:37",
+      "url": "https://youtu.be/QsJGwuRvV98?t=1117",
+      "quote_bn": "জুলাইরে সহ্য করতে পারে না। আর এই পাকচক্র থেকাই মুক্তির স্বপ্ন জুলাই দেখাইছিল। জুলাই সকল শত্রুকে পরাজিত করার আখেরি লড়াইয়ের জন্য আবার তৈরি হন। আমি 2023 এর 24শে ডিসেম্বর বলছিলাম চূড়ান্ত লড়াইয়ের প্রস্তুতি নেন হাসিনার বিরুদ্ধে। তার সাত মাসের মাথায় হাসিনার বিরুদ্ধে চূড়ান্ত লড়াই শুরু হয়েছিল। হাসিনার পতন হয়েছিল।",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "চূড়ান্ত": 2,
+          "লড়াই": 1
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "9H8bD0m-R9M",
+      "upload_date": "20261114",
+      "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+      "view_count": 1347670,
+      "start_s": 1357.81,
+      "timestamp": "22:37",
+      "url": "https://youtu.be/9H8bD0m-R9M?t=1357",
+      "quote_bn": "কুশল জিজ্ঞাস করে বাকশালের এক চামচা পটকা তুষার বাকশালের এক চামচা তার সাথে লাঞ্চ করে আওয়ামী লীগ ঠেকাইতে পারবে এই দল এখন কইতে পারেন তাইলে কি আওয়ামী লীগ শক্তিশালী হইতেছে না এইগুলা শুধু দুর্বলতা না আওয়ামী লীগের এগুলো আওয়ামী [snorts] লীগকে নির্মূল করার বৈধতা উৎপাদন করতেছে ওরা নিজেরাই নিজেদের নির্মূলের বৈধতা উৎপাদন করতেছে",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "চামচা": 2
+        },
+        "mobilization_urgency": {
+          "নির্মূল": 2
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "1vLxeH3o8Qk",
+      "upload_date": null,
+      "title": "Sifat is in jail, why is Chata Rashed rewarded? Pinaki Bhattacharya || The Untold",
+      "view_count": 1300000,
+      "start_s": 312.08,
+      "timestamp": "05:12",
+      "url": "https://youtu.be/1vLxeH3o8Qk?t=312",
+      "quote_bn": "বাবা যুদ্ধ করে দেশ স্বাধীন করিছে শুনেন এই দেশ শহীদ জিয়া যুদ্ধ করে স্বাধীনতার ডাক দিয়ে যুদ্ধ করে স্বাধীন করেছিলেন। শুনেছেন মানে এই জন্য কি তারেক রহমানের দেশের উপরে হিসসা বাড়ে? নাকি হাসিনার বাড়ে? এই দেশের মালিক তারেক রহমান যতটুকু আমরা প্রত্যেক নাগরিক ততটুকুই। দেশের",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 3
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "VOZY4lWVsVg",
+      "upload_date": null,
+      "title": "বাকশালী বধু দিল্লিদাসি শামা ওবায়েদের কিচ্ছা || Pinaki Bhattacharya || The Untold",
+      "view_count": 1100000,
+      "start_s": 100.82,
+      "timestamp": "01:40",
+      "url": "https://youtu.be/VOZY4lWVsVg?t=100",
+      "quote_bn": "নৈরাজ্য সৃষ্টি করতেছে, আইন-শৃঙ্খলা পরিস্থিতির অবনতি করতেছে, খুন জখম করতেছে, অস্ত্র নিয়ে মহড়া দিতেছে, পুলিশের উপরে হামলা করতেছে, গাড়ি পুড়ায় দিতেছে, সন্ত্রাস এবং দেশের অভ্যন্তরে অন্তর্ঘাতমূলক তৎপরতা চালাইতেছে। এখানে ওখানে আগুন দিচ্ছে, এর ওর বাসায় আগুন দিচ্ছে, গাড়িতে আগুন দিচ্ছে, এখানে ওখানে ককটেল ফাটাচ্ছে কি না করতেছে?",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "আগুন": 3
+        }
+      },
+      "entities": [
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "JwqdtSaO87I",
+      "upload_date": null,
+      "title": "Another revolution is coming to Bangladesh: The smell of 24 in the air || Pinaki Bhattacharya || ...",
+      "view_count": 1000000,
+      "start_s": 423.92,
+      "timestamp": "07:03",
+      "url": "https://youtu.be/JwqdtSaO87I?t=423",
+      "quote_bn": "রাজপথে লড়াই করলো সে হিরোইক লড়াই 24 এর মতো না কিন্তু একটা হিরোইক লড়াই করছে আমাদের জেনারেশন নূর হোসেনের জীবন দেওয়া একটি কাব্যিক জীবন দেওয়া মুখে পিঠে লিখল গণতন্ত্র মুক্তিপাক স্বৈরাচার নিপাজক এরপরে আমাদের ট্রেনিং হলো 2013 তে 28শে ফেব্রুয়ারি 2013 মাওলানা সাঈদর ফাঁসির",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "লড়াই": 3
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "ydTb3bwqeVY",
+      "upload_date": "20260808",
+      "title": "শেখ হাসিনারে ডিসেম্বরে ফিরাবে কারা? || Pinaki Bhattacharya || The Untold",
+      "view_count": 901382,
+      "start_s": 783.0,
+      "timestamp": "13:03",
+      "url": "https://youtu.be/ydTb3bwqeVY?t=783",
+      "quote_bn": "আর 11 দল কি করলো গতকাল সচিবালয়ে ঘেরাও করলো আই মনে কি প্রোগ্রাম থ্রো করা হয়েছিল পাঁচই আগস্ট যে হাসিনা বক্তৃতা দিবে এটা তো আগে থেকে জানতো তো হাসিনা বক্তৃতা দিলে কি বলবে সেটা অনুমান করা কি কষ্ট নাকি তো এটা বোঝা যায় না যে তারপরের দিন আমাদের একটা অ্যাকশন দেখাইতে হবে গতকাল তো বিরোধী দলের ইন্ডিয়ান হাই কমিশন ঘেরাও করতে যাওয়া উচিত ছিল কিন্তু ঘেরাও করলো",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "ঘেরাও": 3
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "sz-vJ81al4M",
+      "upload_date": "20261106",
+      "title": "মুসলমানরা ট্রাম্পরে হারায় নাই, তাইলে কারা? Pinaki Bhattacharya || The Untold",
+      "view_count": 849892,
+      "start_s": 226.89,
+      "timestamp": "03:46",
+      "url": "https://youtu.be/sz-vJ81al4M?t=226",
+      "quote_bn": "প্রধান অর্থনীতিবিদ মার্ক ড্যান্ডি এটা হিসাব করছেন যে এই যুদ্ধে গড় আমেরিকান একটা পরিবারের পকেট থেইকা তুইলা নিছে দুই হাজার ডলার 1100 গেছে জ্বালানিতে 540 গেছে বাড়তি সুদে 360 সরাসরি যুদ্ধের খরচে মানে যুদ্ধের খরচটা ওর পকেট থেকে নিছে আর জ্বালানির অংশ",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 2,
+          "হিসাব": 1
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "C2Ke8054-TI",
+      "upload_date": null,
+      "title": "All Faults Lead to Ishraque || Ishraque Hossain || Pinaki Bhattacharya || The Untold",
+      "view_count": 807000,
+      "start_s": 1278.96,
+      "timestamp": "21:18",
+      "url": "https://youtu.be/C2Ke8054-TI?t=1278",
+      "quote_bn": "উল্টা কমিছে দুনিয়ার কোথাও বন্দুক দিয়া মাদক সমস্যার সমাধান করা যায় নাই ইশরাক তো কইছে যুদ্ধ করবে কর যুদ্ধ করো হিসাব মিলায় দিমুনি পরে কিছু বদলাবে না আগেই ক দিলাম লিখে দিতে পারি গ্যারান্টি তলে করণীয় কি",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 2,
+          "হিসাব": 1
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "dMaOzWRkTTY",
+      "upload_date": null,
+      "title": "India's Fear of the Makkah Pact || Makkah Pact || Pinaki Bhattacharya || The Untold",
+      "view_count": 771000,
+      "start_s": 219.76,
+      "timestamp": "03:39",
+      "url": "https://youtu.be/dMaOzWRkTTY?t=219",
+      "quote_bn": "দফা ছিল পূর্ব পাকিস্তানের নিরাপত্তা প্রশ্ন যে পূর্ব পাকিস্তানের নিরাপত্তার একটা মিলিশিয়া এবং প্যারামিলিটারি বাহিনী গঠন করতে হবে। আর এটম বোমা কোন ডেটারেন্ট না। এটা দিয়ে যুদ্ধ ঠেকানো যায় না বা যুদ্ধ যেতাও যায় না। এটম বমা দিয়ে যুদ্ধ যেতা গেলে ভিয়েতনাম থেকে আমেরিকা লেজ গুটা",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 3
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "ChkLGU_WR6A",
+      "upload_date": null,
+      "title": "Awami League's arrogance will end tomorrow || Pinaki Bhattacharya || The Untold",
+      "view_count": 745000,
+      "start_s": 95.44,
+      "timestamp": "01:35",
+      "url": "https://youtu.be/ChkLGU_WR6A?t=95",
+      "quote_bn": "করেন। নিজের আশেপাশে ইন্ডিয়ান মাল রাইখা আমাদের সাথে কোনো কার্যকর ঐক্য হবে না। দেশবাসীকে আশ্বস্ত করতেছি ফ্যাসিবাদ ফিরবে না তবে বাংলাদেশে তাদের সাথে আমাদের চূড়ান্ত ফয়সালা করতে হবে। সেই প্রস্তুতি আসেন আমরা নেই। এই লড়াই আমাদের জিততে হবে আমরা জিতবো ইনশাআল্লাহ কারণ আগেও আমরাই জিতছি। ইনক্ল্যাব জিন্দাবাদ",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "চূড়ান্ত": 1,
+          "ফয়সালা": 1,
+          "লড়াই": 1
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "pgNS32Izj2E",
+      "upload_date": null,
+      "title": "Soldiers' Lives at Risk || A Heart-Wrenching Letter from Inside the Army || Pinaki Bhattacharya |...",
+      "view_count": 715000,
+      "start_s": 1052.32,
+      "timestamp": "17:32",
+      "url": "https://youtu.be/pgNS32Izj2E?t=1052",
+      "quote_bn": "সমস্যা না। এটাই আমাদের রাষ্ট্রের চরিত্র। এটা খালি সেনাবাহিনীর না। সব জায়গায় একই জিনিস। এটা সেই একই রাষ্ট্র। যেইটা তার গার্মেন্ট শ্রমিকের হিসাব রাখে না, তার প্রবাসী শ্রমিকের কফিনের হিসাব রাখে না। তার সড়কের লাশের হিসাব রাখে না। আমাদের রাষ্ট্র মানুষ গুনে না। রাষ্ট্র খালি সেটাই গনে যেটার আদর্শ দেয় বা যেইটার",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "হিসাব": 3
+        }
+      },
+      "entities": [
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "uCcKy_WkArM",
+      "upload_date": null,
+      "title": "How to Make Our Military Invincible? Pinaki Bhattacharya || The Untold",
+      "view_count": 687000,
+      "start_s": 666.96,
+      "timestamp": "11:06",
+      "url": "https://youtu.be/uCcKy_WkArM?t=666",
+      "quote_bn": "বিমান বর্তমানে বিমান যুদ্ধ পুরোটাই হইতেছে রাডার ইলেকট্রনিক্স কাউন্টার ইলেকট্রনিক্স লং রেঞ্জ মিসাইলের কম্পিটিশন কারটা কার থেকে বেশি কার্যকর এইটার যুদ্ধ যারটা বেশি কার্যকর সেটা জিতে যায়। রাডার ইলেকট্রনিক্স আধুনিক বিভিএন যুদ্ধ পুরা অসর অন্ধের হাতি দেখার মত। একটা ছোট্ট যুদ্ধবিমানের মধ্যে যে নিজস্ব রাডার থাকে",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "mobilization_urgency": {
+          "যুদ্ধ": 3
+        }
+      },
+      "entities": []
+    },
+    {
+      "video_id": "DR-mZMKwwNE",
+      "upload_date": null,
+      "title": "কেমন হলো নতুন অন্তর্বর্তীকালীন সরকার ? Pinaki Bhattacharya || The Untold",
+      "view_count": 4300000,
+      "start_s": 271.76,
+      "timestamp": "04:31",
+      "url": "https://youtu.be/DR-mZMKwwNE?t=271",
+      "quote_bn": "আপনি যদি নিজেকে একটা প্রশ্ন করেন প্রশ্নটা এরকম যে ডক্টর ইউনুস আমরা একটা ফ্যাসিস্ট ব্যবস্থার বিরুদ্ধে আমরা লড়েছি ফ্যাসিস্ট শক্তির বিরুদ্ধে লড়েছি ঠিক আছে এই ফ্যাসিস্ট যে সংবিধান যেটা আছে কেমন এই সংবিধানের অধীনে তো লড়াই করিনি আমরা গণঅভুত্থান করেছি মূলত সংবিধান বিরোধী কাজ",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "ফ্যাসিস্ট": 3
+        },
+        "mobilization_urgency": {
+          "লড়াই": 1
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "yunus_interim",
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "L3A7_ELcaE4",
+      "upload_date": null,
+      "title": "Leader of the Rogues, Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 199.36,
+      "timestamp": "03:19",
+      "url": "https://youtu.be/L3A7_ELcaE4?t=199",
+      "quote_bn": "মুজিবের হাতে কুক্ষিগত হলো এই সবগুলি বিভাগ তিনি নিজেই পরিণত হলেন রাষ্ট্রে ঠিক একইভাবে হাসিনা পরিণত হয়েছিল অতি রাষ্ট্রে এইভাবেই স্বাধীনতা যুদ্ধ পূর্বকালের গণতান্ত্রিক অধিকার আদায়ের সংগ্রামের নেতা মাত্র চার বছরের কম সময়ের মধ্যে বাংলাদেশে ফ্যাসিবাদী এক",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "ফ্যাসিবাদী": 1
+        },
+        "mobilization_urgency": {
+          "যুদ্ধ": 1,
+          "সংগ্রাম": 1
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "L3A7_ELcaE4",
+      "upload_date": null,
+      "title": "Leader of the Rogues, Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 938.08,
+      "timestamp": "15:38",
+      "url": "https://youtu.be/L3A7_ELcaE4?t=938",
+      "quote_bn": "থেকে তার বিরুদ্ধে সংগ্রামদের সবচেয়ে বড় সংগঠন জাসদ জন্ম নেয় মুজিব কখনোই দেশের ঐক্য এবং সংহতির প্রতীক বা ইউনিফাইন ফিগার ছিলেন না সে ছিল সদ্য স্বাধীন দেশে চূড়ান্ত বিভেদ সৃষ্টিকারী ইন্ডিয়া অনুরাগী এক দেশদ্রোহী শাসক সে ছিল অত্যাচারী লুটেরা এবং কুখ্যাত এক মহারাজ",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "দেশদ্রোহী": 1
+        },
+        "mobilization_urgency": {
+          "চূড়ান্ত": 1,
+          "সংগ্রাম": 1
+        }
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "xohXOb1evq4",
+      "upload_date": null,
+      "title": "Harassment of Yunus: Who’s Next? Pinaki Bhattacharya || The Untold",
+      "view_count": 998000,
+      "start_s": 826.72,
+      "timestamp": "13:46",
+      "url": "https://youtu.be/xohXOb1evq4?t=826",
+      "quote_bn": "দিয়ে খাইটা যাওয়া। কারণ দল ফিরলে আজকের খাটনিরতে হিসাব হবে পথ পাইবে পুরস্কার পাইবে ওই জন্য এই যে জননেফ কেনেডির ঘটনা ওই হিসাবের একটা কিস্তি ও কিস্তি দিয়ে দেখল প্রত্যেকটা বাকশালী জাওরা মজগলা হইতেছে এক একটা কিস্তি ওদের ভবিষ্যতের বিনিয়োগ আমরা নিষেধাজ্ঞা দিয়া দলটারে",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "বাকশালী": 1
+        },
+        "mobilization_urgency": {
+          "হিসাব": 2
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "S8T6BkArtaM",
+      "upload_date": null,
+      "title": "Who are the India-loyal generals with Waker in the mission to bring back Hasina || Pinaki Bhattac...",
+      "view_count": 956000,
+      "start_s": 1491.04,
+      "timestamp": "24:51",
+      "url": "https://youtu.be/S8T6BkArtaM?t=1491",
+      "quote_bn": "আলোচ্য দুই ইন্ডিয়ান এজেন্ট সামরিক বাহিনীর গোয়েন্দা এবং নিরাপত্তা ইউনিট প্রধানের রেজিস্টেন্স বা প্রতিরোধ। তারা অপরাধীদের তথ্যপ্রবাহ সংশ্লিষ্ট বাহিনীগুলোর কাছে প্রদান করতে বাধা দিত। এবং খুনি আওয়ামী লীগ, ছাত্রলীগ, যুবলীগ সহ ফ্যাসিস্ট রাজনৈতিক অপরাধীদের কাছে তাদের বিরুদ্ধে পরিচালিত অপারেশনের খবর গোপন সূত্রের মাধ্যমে আগেভাগে পৌঁছায়",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "outgroup_delegitimization": {
+          "ফ্যাসিস্ট": 1,
+          "এজেন্ট": 1,
+          "খুনি": 1
+        },
+        "mobilization_urgency": {
+          "প্রতিরোধ": 1
+        }
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    }
+  ],
+  "top_delegitimization_segments": [
+    {
+      "video_id": "9H8bD0m-R9M",
+      "upload_date": "20261114",
+      "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+      "view_count": 1347670,
+      "start_s": 1078.0,
+      "timestamp": "17:58",
+      "url": "https://youtu.be/9H8bD0m-R9M?t=1078",
+      "quote_bn": "সারা জীবন আওয়ামী লীগের বিরুদ্ধে তা বলে নাই। আওয়ামী লীগ তো একটা ফ্যাসিস্ট দল। হাসিনা আমলে আমরা আওয়ামী লীগকে ফ্যাসিস্ট বললে একদল কইতো না না ফ্যাসিস্ট না আওয়ামী লীগ হইতেছে স্বৈরাচার। আমি সেই সময় একটা ভিডিও করছিলাম যে হাসিনা কি ফ্যাসিস্ট? ফ্যাসিস্ট আর স্বৈরাচারের মধ্যে তফাত কি জানেন? না জানলে আওয়ামী লীগকে ঠেকাইতে পারবেন",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 5
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "n3WcyfWfnzg",
+      "upload_date": null,
+      "title": "Why was Nur beaten like this? Pinaki Bhattacharya || The Untold",
+      "view_count": 3500000,
+      "start_s": 247.04,
+      "timestamp": "04:07",
+      "url": "https://youtu.be/n3WcyfWfnzg?t=247",
+      "quote_bn": "মির্জা ফখরুল সাহেবকে বানায় ভারতের দালাল আমির খসু মাহমুদ চৌধুরীকে বানায় ভারতের দালাল রুমিন ফারানাকে নিয়ে ভিডিও বানায় সালাউদ্দিন সাহেবকে নিয়ে ভিডিও বানায় জামাতের নায়েব আমির তাহের সাহেবকে নিয়ে ভিডিও বানায় আমাদেরকে নিয়ে বানায় তাহলে এই দেশে আর রইল টাকে বাকি তাহলে তাদের",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "ভারতের দালাল": 2,
+        "দালাল": 2
+      },
+      "entities": [
+        "india_delhi",
+        "bnp_tarique",
+        "jamaat_islamist"
+      ]
+    },
+    {
+      "video_id": "VOZY4lWVsVg",
+      "upload_date": null,
+      "title": "বাকশালী বধু দিল্লিদাসি শামা ওবায়েদের কিচ্ছা || Pinaki Bhattacharya || The Untold",
+      "view_count": 1100000,
+      "start_s": 63.38,
+      "timestamp": "01:03",
+      "url": "https://youtu.be/VOZY4lWVsVg?t=63",
+      "quote_bn": "মৃত্যুদণ্ডপ্রাপ্ত ফ্যাসিস্ট খুনি হাসিনাকে আশ্রয় দেওয়ার চাইতে বড় শত্রুতা আর কি হইতে পারে? এই দালালদের দেশবাসীর প্রশ্ন করা উচিত। এই দালালদের সামনা সামনি দাঁড়ায় দেশবাসীর প্রশ্ন করা উচিত। মানবতা বিরোধী অপরাধের মামলায় এই মৃত্যুদণ্ডপ্রাপ্ত পলাতক আসামি",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "দালাল": 2,
+        "ফ্যাসিস্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "DR-mZMKwwNE",
+      "upload_date": null,
+      "title": "কেমন হলো নতুন অন্তর্বর্তীকালীন সরকার ? Pinaki Bhattacharya || The Untold",
+      "view_count": 4300000,
+      "start_s": 271.76,
+      "timestamp": "04:31",
+      "url": "https://youtu.be/DR-mZMKwwNE?t=271",
+      "quote_bn": "আপনি যদি নিজেকে একটা প্রশ্ন করেন প্রশ্নটা এরকম যে ডক্টর ইউনুস আমরা একটা ফ্যাসিস্ট ব্যবস্থার বিরুদ্ধে আমরা লড়েছি ফ্যাসিস্ট শক্তির বিরুদ্ধে লড়েছি ঠিক আছে এই ফ্যাসিস্ট যে সংবিধান যেটা আছে কেমন এই সংবিধানের অধীনে তো লড়াই করিনি আমরা গণঅভুত্থান করেছি মূলত সংবিধান বিরোধী কাজ",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 3
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "yunus_interim",
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "L3A7_ELcaE4",
+      "upload_date": null,
+      "title": "Leader of the Rogues, Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 1149.04,
+      "timestamp": "19:09",
+      "url": "https://youtu.be/L3A7_ELcaE4?t=1149",
+      "quote_bn": "চেয়ে খুনি হাসিনার নব্য বাকশাল ছিল অনেক বেশি ভয়ঙ্কর আর তা হলো আইকন মুজিবের আদলে সে ফ্যাসিবাদী বাকশালী শাসন কায়েম রাখার জন্য লক্ষ্যপণের বিনিময়ে অর্জিত আমাদের স্বাধীনতা সার্বভৌমত্ব আঞ্চলিক অখন্ডতাকে বিসর্জন দিয়া দেশটাকে ইন্ডিয়ার উপনিবেশ বানায় দিছিল মোদির মৌলবাদী হিন্দুস্তানের সক্রিয় সাহায্য ছাড়া হাসিনার পক্ষে তার",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিবাদী": 1,
+        "বাকশালী": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "rTcprWQhJEY",
+      "upload_date": null,
+      "title": "Is Hasina dead? Pinaki Bhattacharya || The Untold",
+      "view_count": 2200000,
+      "start_s": 432.56,
+      "timestamp": "07:12",
+      "url": "https://youtu.be/rTcprWQhJEY?t=432",
+      "quote_bn": "গণহত্যাকারী খুনি নির্লজ্য ফ্যাসিস্ট হাসিনা ছাত্রদের উদ্দেশ্যে বক্তব্য দেওয়ার খায়েশ করেছে। এই স্পর্ধার জবাব দিতে হবে। এই স্পর্ধার জবাব দেব আমরা। ধানমন্ডি 32 নাম্বার কুড়িয়ে দিয়ে। যেই মুহূর্তে সে বক্তব্য দেওয়া শুরু করবে। সেই মুহূর্তে",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "খুনি": 1,
+        "গণহত্যাকারী": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "KEJF8c8EgB4",
+      "upload_date": null,
+      "title": "ইলন মাস্কের সাথে ইউনুসের বৈঠক || কিন্তু মোদির সাথে শুধু সৌজন্য সাক্ষাৎ! Pinaki Bhattacharya",
+      "view_count": 1600000,
+      "start_s": 475.52,
+      "timestamp": "07:55",
+      "url": "https://youtu.be/KEJF8c8EgB4?t=475",
+      "quote_bn": "এই সুশীলদের কেন মনে হচ্ছে একজন ফ্যাসিস্টের জন্য গণতন্ত্রের প্রটেকশন দরকার সে কি গণতন্ত্র বিশ্বাস করে সে কি জয় বাংলা বলা বন্ধ করবে সে কি জঙ্গি পাকিস্তানের বীর মত তৌহিদ জনতা এই সমস্ত বইলা আমাদের মুখে থুতু দেওয়া বন্ধ করবে ফ্যাসিস্টদের গণতান্ত্রিক অধিকার বা আইনের প্রটেকশন দেওয়া আপনার হইতেছে সুশীল জাওরামু মনে রাখবেন ফ্যাসিস্ট বাঘ কেন কোন",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 3
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "KEJF8c8EgB4",
+      "upload_date": null,
+      "title": "ইলন মাস্কের সাথে ইউনুসের বৈঠক || কিন্তু মোদির সাথে শুধু সৌজন্য সাক্ষাৎ! Pinaki Bhattacharya",
+      "view_count": 1600000,
+      "start_s": 496.72,
+      "timestamp": "08:16",
+      "url": "https://youtu.be/KEJF8c8EgB4?t=496",
+      "quote_bn": "স্বাধীনতাতেই বিশ্বাস করে না সে আপনার গণতান্ত্রিক উদারতার সুযোগ নিয়ে তার অগণতান্ত্রিক মতবাদ প্রতিষ্ঠিত করবে এটাই ফ্যাসিস্ট ফ্যাসিস্টের কোন বাক স্বাধীনতা নাই কোন গণতান্ত্রিক আইনি অধিকার নাই ফ্যাসিস্টকে সাধারণ নাগরিক বা মানুষ হিসেবে ডিল করতে গেলে আপনি বিপদে পড়বেন আমাদের পরিষ্কার হইতে হবে যে উগ্র",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 3
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "etMo03LsDr0",
+      "upload_date": null,
+      "title": "রুমিনুররে ইন্ডিয়া যেই টোপ দিসে || Pinaki Bhattacharya || The Untold",
+      "view_count": 1400000,
+      "start_s": 936.38,
+      "timestamp": "15:36",
+      "url": "https://youtu.be/etMo03LsDr0?t=936",
+      "quote_bn": "শেয়ার করে জানাইলো ওরা এখন ইন্ডিয়ায়। পোদবালকই সেলফি শেয়ার করে জানাইছে। ওরা আর খুনিরা আর কাউরে পাঠাইলো না, পোদবালকেরে পাঠাইলো ছবি। চিন্তা করেন। মানে তার সাথে আগে থেকে যোগাযোগ ছিল এই খুনিদের। এই খুনের তদন্ত হইলে দেখা যাবে ওই পোদবালকের সাথে তার যোগাযোগ আছে, খুনিদের সাথে। পোদবালক এই হাদি খুনের সাথে যুক্ত আছে।",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "খুনি": 3
+      },
+      "entities": []
+    },
+    {
+      "video_id": "S8T6BkArtaM",
+      "upload_date": null,
+      "title": "Who are the India-loyal generals with Waker in the mission to bring back Hasina || Pinaki Bhattac...",
+      "view_count": 956000,
+      "start_s": 1491.04,
+      "timestamp": "24:51",
+      "url": "https://youtu.be/S8T6BkArtaM?t=1491",
+      "quote_bn": "আলোচ্য দুই ইন্ডিয়ান এজেন্ট সামরিক বাহিনীর গোয়েন্দা এবং নিরাপত্তা ইউনিট প্রধানের রেজিস্টেন্স বা প্রতিরোধ। তারা অপরাধীদের তথ্যপ্রবাহ সংশ্লিষ্ট বাহিনীগুলোর কাছে প্রদান করতে বাধা দিত। এবং খুনি আওয়ামী লীগ, ছাত্রলীগ, যুবলীগ সহ ফ্যাসিস্ট রাজনৈতিক অপরাধীদের কাছে তাদের বিরুদ্ধে পরিচালিত অপারেশনের খবর গোপন সূত্রের মাধ্যমে আগেভাগে পৌঁছায়",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "এজেন্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "jfl4rSFwuwA",
+      "upload_date": null,
+      "title": "Hasina at Petrapole: What Is India’s True Strategy? | Pinaki Bhattacharya || The Untold",
+      "view_count": 910000,
+      "start_s": 82.81,
+      "timestamp": "01:22",
+      "url": "https://youtu.be/jfl4rSFwuwA?t=82",
+      "quote_bn": "ফরিদপুর। ৮৪ সালে ওই ফরিদপুর ভাইঙ্গা পাঁচটা জেলা করা হয়, এখনকার রাজবাড়ীও ওই ফরিদপুরের মধ্যেই আছিল। এর বাইরে বরগুনা সহ আরও কয়েকটা জেলাতেও বাকশালীরা তান্ডব চালাইতেছে। এইটার শুরু গত নভেম্বর থেইকা, পলাতক ফ্যাসিস্ট খুনি হাসিনা ঘোষণা দিল সে",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "বাকশালী": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "rDDnrhWREtI",
+      "upload_date": null,
+      "title": "Bangladesh's National Anthem Must Be Changed || Pinaki Bhattacharya || The Untold",
+      "view_count": 687000,
+      "start_s": 1049.04,
+      "timestamp": "17:29",
+      "url": "https://youtu.be/rDDnrhWREtI?t=1049",
+      "quote_bn": "পারে এ ধারণা আমার ছিল না। রঠার অখন্ড সোনার বাংলা ছিল অখন্ড ভারতমাতার একটা অংশ। এই গান কিভাবে কোন যুক্তিতে স্বাধীন বাংলাদেশের জাতীয় সংগীত হয়? যারা এই গানকে বাংলাদেশের জাতি সংগীত হিসেবে গৃহীত করাইছে তাদের মধ্যে মুখ্য চরিত্র হচ্ছে কুখ্যাত ভারতের দালাল রয়ের এজেন্ট চিত্তরঞ্জন সুতারের সহচর সিরাজুল আলম খান।",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ভারতের দালাল": 1,
+        "দালাল": 1,
+        "এজেন্ট": 1
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "aWeTiGXp6AU",
+      "upload_date": null,
+      "title": "You Are Hamlet, How Will You Find Your Way? Pinaki Bhattacharya || The Untold",
+      "view_count": 544000,
+      "start_s": 627.42,
+      "timestamp": "10:27",
+      "url": "https://youtu.be/aWeTiGXp6AU?t=627",
+      "quote_bn": "দেশের রাজা, তার মায়ের স্বামী। সে পাগলের মত ভান শুরু করে যাতে কেউ তার মতলব না বুঝে আর, ভাবে দিনের পর দিন ভাবে ভূতটা কি সত্যিই তার বাবা, নাকি শয়তান তারে ফান্দে ফেলাইতেছে না তো? হ্যামলেট নিজেই বলেন যে, আত্মারে আমি দেখছি সেটা শয়তানও হইতে পারে, আর শয়তানের ক্ষমতা তো আছে প্রিয় মানুষের",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "শয়তান": 3
+      },
+      "entities": []
+    },
+    {
+      "video_id": "iKSzYN6pY8Q",
+      "upload_date": null,
+      "title": "The Many Evils of Hypocrite Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 409000,
+      "start_s": 3280.32,
+      "timestamp": "54:40",
+      "url": "https://youtu.be/iKSzYN6pY8Q?t=3280",
+      "quote_bn": "সেসব আলাপ আরেকদিন হবে। এবার আসি শেষ আলাপে। কয়েকদিন আগে হাসিনা ভারতের দালাল গণশত্রু জসিম পাকিস্তানের কাছে দাবি উত্থাপন করছে যে পাকিস্তানকে 71 এর জন্য ক্ষমা চাইতে হবে। ক্ষমা যদি চাওয়াই লাগে সেটা সর্বপ্রথম চাবে আওয়ামী লীগ আর ইন্ডিয়া। [গলা পরিষ্কার করা] আমে গুন্ডার আর ভারতের এজেন্টের মাধ্যমে 25শে মার্চের",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "ভারতের দালাল": 1,
+        "দালাল": 1,
+        "এজেন্ট": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "HUzOh-9PY58",
+      "upload_date": null,
+      "title": "Dr. Yunus's Government on the Path to Failure || Pinaki Bhattacharya || The Untold",
+      "view_count": 5900000,
+      "start_s": 1170.76,
+      "timestamp": "19:30",
+      "url": "https://youtu.be/HUzOh-9PY58?t=1170",
+      "quote_bn": "মারিয়ে যারা ক্ষমতার মসনদে বসলেন তারা এই ফ্যাসিস্টকে সাফসূত্র করে আবার আমাদের পরিবেশন করবেন হাসিনার অনুগতদের দিয়ে প্রশাসন চালাবেন পিছনে ফ্যাসিস্টের আইকনের ছবি জুলিয়ে একটুও গ্লানিতে ভুগবেন না ইয়াসিন আরাফাতের বাবা আবুল কালামের",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "DR-mZMKwwNE",
+      "upload_date": null,
+      "title": "কেমন হলো নতুন অন্তর্বর্তীকালীন সরকার ? Pinaki Bhattacharya || The Untold",
+      "view_count": 4300000,
+      "start_s": 365.44,
+      "timestamp": "06:05",
+      "url": "https://youtu.be/DR-mZMKwwNE?t=365",
+      "quote_bn": "দায়ী কর্মকর্তা এবং খুনি হাসিনাকে নির্বিঘ্নে পার করে দেওয়ার সহযোগী হিসেবে চিহ্নিত করছেন বলেন দেখি এই গণঅভ্যুত্থানে নেতৃত্ব দানকারী কিশোর তরুণ যুবকদের সংস্কার ভাবনার সাথে স্বৈরাচারের দোসর ফ্যাসিস্টের দোসর এবং শেষ মুহূর্ত পর্যন্ত বল প্রয়োগকারী সংস্থা সেনাবাহিনী প্রধান ওয়াকরুজ্জামান আর দেশের সেরা",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "PK_4rjv2zYw",
+      "upload_date": null,
+      "title": "Army Chief Waqar-uz-Zaman: Get well soon || Pinaki Bhattacharya || The Untold",
+      "view_count": 3900000,
+      "start_s": 1097.2,
+      "timestamp": "18:17",
+      "url": "https://youtu.be/PK_4rjv2zYw?t=1097",
+      "quote_bn": "দেখি এই দেশদ্রোহীকে প্রমোশন দেওয়ার পর এখন আপনি সেনাবাহিনীর তরুণ অফিসারদের সামনে মুখ দেখাইবেন কি করে বাংলাদেশের প্রত্যেকটা মানুষ জানে শেখ হাসিনার গত 15 বছরের ফ্যাসিস্ট দুঃশাসনের মূল পৃষ্ঠপোষক ছিল ইন্ডিয়া আরো জানে শেখ",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "দেশদ্রোহী": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al",
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "PK_4rjv2zYw",
+      "upload_date": null,
+      "title": "Army Chief Waqar-uz-Zaman: Get well soon || Pinaki Bhattacharya || The Untold",
+      "view_count": 3900000,
+      "start_s": 1116.48,
+      "timestamp": "18:36",
+      "url": "https://youtu.be/PK_4rjv2zYw?t=1116",
+      "quote_bn": "পরিবারের প্রত্যেকটা লোক ইন্ডিয়ার প্রতি অনুগত বাংলাদেশের স্বার্থে নয় মিস্টার ওয়াকারুজ্জামানের পরিবারের 100 ভাগ সদস্যই ইন্ডিয়ার স্বার্থে নিবেদিত আজ আপনাদের সকলকে বুঝতে হবে খুনি হাসিনা আশ্রয় পাইছে ইন্ডিয়াতে অন্য কোন গণতান্ত্রিক সভ্য দেশ এই ফ্যাসিস্ট দুর্নীতিবাজ গণহত্যাকারিনীকে জায়গা",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "jy8i0QHoQTE",
+      "upload_date": null,
+      "title": "জেনারেল ওয়াকার কী সিসির মতো সরকার আনতে চায় ? Pinaki Bhattacharya || The Untold",
+      "view_count": 3900000,
+      "start_s": 565.92,
+      "timestamp": "09:25",
+      "url": "https://youtu.be/jy8i0QHoQTE?t=565",
+      "quote_bn": "স্টারের ভূষণ কিন্তু এটা কেন হবে মাধ্যম কি এখনো খুনি হাসিনার শাসন আমলে গড়ে ওঠা ভীতির পুরানো মানসিকতার রাজত্বে বসবাস করতেছেন নাকি তারা জেনারেল ওয়ার্কারকে খুনি হাসিনার বোন জামাই ভাইবা এখনো সন্ত্রস্ত থাকে তাকে সমীহ করে আচ্ছা আরেকটা জিনিস বলি আপনারা বলেন তো দেখি",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "খুনি": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "jy8i0QHoQTE",
+      "upload_date": null,
+      "title": "জেনারেল ওয়াকার কী সিসির মতো সরকার আনতে চায় ? Pinaki Bhattacharya || The Untold",
+      "view_count": 3900000,
+      "start_s": 886.56,
+      "timestamp": "14:46",
+      "url": "https://youtu.be/jy8i0QHoQTE?t=886",
+      "quote_bn": "সমস্ত অতিথিদের আমন্ত্রণ জানাইছিলেন চার নাম্বার বাংলাদেশ বেসামরিক বিমান চলাচল কর্তৃপক্ষ কি খুনি হাসিনার ইন্ডিয়া যাওয়ার ফ্লাইট ক্লিয়ারেন্স ছাড়পত্র পাইছিল যদি না পাইয়া থাকে তাইলে খুনি পালালো কার সাথে সহায়তায় পলানরত স্বৈরাচারিণীর বিমানের ট্রান্সপন্ডার কেন বাংলাদেশের আকাশ সীমা অতিক্রম করা পর্যন্ত",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "খুনি": 2
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "n3WcyfWfnzg",
+      "upload_date": null,
+      "title": "Why was Nur beaten like this? Pinaki Bhattacharya || The Untold",
+      "view_count": 3500000,
+      "start_s": 873.04,
+      "timestamp": "14:33",
+      "url": "https://youtu.be/n3WcyfWfnzg?t=873",
+      "quote_bn": "শক্তিসমূহ এবং পক্ষ অবলম্বনকারী রাজনৈতিক দলগুলোকে অতিদ্রুত একসাথে বসতে হবে। যেখানে বিএনপি জামাতে ইসলাম এনসিপি সহ খুনি হাসিনা সরকারের উৎখাতের আন্দোলনের সহযোগী অন্য দলগুলোর ঐক্যবদ্ধভাবে ফ্যাসিবাদের দোসর এবং ইন্ডিয়ার এজেন্ট জাতীয় পার্টি এবং 14 দলকে নিষিদ্ধ করার কর্মসূচি দিতে হবে আজকার এই হামলায় কেবল",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "এজেন্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al",
+        "bnp_tarique",
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "xOIMHBQ3OLs",
+      "upload_date": null,
+      "title": "বিএনপিকে ক্ষমতায় আসতে দেয়া যাবেনা || Pinaki Bhattacharya || The Untold",
+      "view_count": 3300000,
+      "start_s": 1222.08,
+      "timestamp": "20:22",
+      "url": "https://youtu.be/xOIMHBQ3OLs?t=1222",
+      "quote_bn": "ছাড়া এই মামলার বিচারিক প্রক্রিয়াতে কেউ দাবি করে নাই যে হাওয়া ভবনে কোন মিটিং হয়েছিল যেইখানে হামলার সিদ্ধান্ত নেওয়া হয়েছিল আর মুফতি হান্নান কে অকথ্য নির্যাতন করে একটা জবানবন্দী আদার করলে সে জবানবন্দীর কোথাও এই মিটিং এর তারিখের উল্লেখ নাই আগেই বলছি কিন্তু হাসিনার দালাল ইন্ডিয়ার দালাল এনায়েত প্রভুপাদ",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "দালাল": 2
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "xOIMHBQ3OLs",
+      "upload_date": null,
+      "title": "বিএনপিকে ক্ষমতায় আসতে দেয়া যাবেনা || Pinaki Bhattacharya || The Untold",
+      "view_count": 3300000,
+      "start_s": 1354.16,
+      "timestamp": "22:34",
+      "url": "https://youtu.be/xOIMHBQ3OLs?t=1354",
+      "quote_bn": "থাকলে তো ওর তো আর ইন্ডিয়ার দালালি করতে হয় না হাসিনারও দালালি করতে হয় না এরপরে প্রভুপাদ দাবি করছে যে বিএনপির নেতারা নাকি বাংলা ভাইয়ের যে এমপি কে পৃষ্ঠপশতা করছে বিএনপি জামা একত জোট সরকার জঙ্গি গোষ্ঠীকে তোষণ করতো তাদেরকে পালতো এন্ড পরে নিজেদের কাজেও ব্যবহার করছে তার সোর্স কে জানেন নূর মোহাম্মদ কিশোরগঞ্জ থেকে",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "দালালি": 2
+      },
+      "entities": [
+        "india_delhi",
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "_n1FIQ2QYdg",
+      "upload_date": null,
+      "title": "I am disturbed, I am terrified || Caretaker Government 2024 || Pinaki Bhattacharya || The Untold",
+      "view_count": 3200000,
+      "start_s": 217.36,
+      "timestamp": "03:37",
+      "url": "https://youtu.be/_n1FIQ2QYdg?t=217",
+      "quote_bn": "মোহাম্মদ ইউসের সাথে কথা বলার জন্য সেখানে যেতে হবে কেন এই বাটপারের আতিথিয়তা কেন গ্রহণ করতে হবে কোন কারণে লোকটা যে খুনি হাসিনার মনোনয়ন এবং অনুগ্রহ নিয়ে তার 15 বছরের ফ্যাসিবাদী শাসন আমলে বিজিএমএ এবং এফবিসিসি এর সভাপতিত্ব করেছে তাই ছাত্রনেতাদেরকে জানানো হয়নি কেন এই সকল",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিবাদী": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "_n1FIQ2QYdg",
+      "upload_date": null,
+      "title": "I am disturbed, I am terrified || Caretaker Government 2024 || Pinaki Bhattacharya || The Untold",
+      "view_count": 3200000,
+      "start_s": 390.88,
+      "timestamp": "06:30",
+      "url": "https://youtu.be/_n1FIQ2QYdg?t=390",
+      "quote_bn": "হাসিনার আইনমন্ত্রীর সাথে মিলে ওইখানে তার একমাত্র কাজ ছিল নানা পর্যায়ে ব্যবসায়ীদেরকে দুদকের তদন্ত জালে আবদ্ধ করে কোটি কোটি টাকা আদায় করা সব ব্যবসায়ীরা আমার কথার প্রমাণ দেবে বিচারকদের মধ্যে ইন্ডিয়ান এজেন্ট হিসেবে কুখ্যাতি অর্জনকারী এই শাহাবুদ্দিন চুপ্পুকে চোরের রানী শেখ হাসিনা খুব পছন্দ করতো চাকরিজ জীবনের সকল পর্বে ফ্যাসিস্ট",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "এজেন্ট": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "RQ1Nb2mpqJE",
+      "upload_date": null,
+      "title": "Is BNP now just an extortion party? || What is the future of the workers? Pinaki Bhattacharya || ...",
+      "view_count": 3100000,
+      "start_s": 61.28,
+      "timestamp": "01:01",
+      "url": "https://youtu.be/RQ1Nb2mpqJE?t=61",
+      "quote_bn": "ধন্যবাদ আমার জন্য অ্যাকশন ডাইরেক্ট অ্যাকশন যুব ভাইয়েরা অ্যাকশন ডাইরেক্ট অ্যাকশন অ্যাকশন ডাইরেক্ট অ্যাকশন আওয়ামী লীগের দালাল হুশিয়ার সাবধান হুশিয়ার সাবধান আওয়ামী লীগের দালাল একটা ধইরা ধইরা",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "দালাল": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "Cdlhz6WTL68",
+      "upload_date": null,
+      "title": "লুঙ্গি পরে ইন্ডিয়ার গেস্ট হাউজে দেশ চালানো শিখছেন সালাউদ্দিন || Pinaki Bhattacharya || The Untold",
+      "view_count": 3000000,
+      "start_s": 768.24,
+      "timestamp": "12:48",
+      "url": "https://youtu.be/Cdlhz6WTL68?t=768",
+      "quote_bn": "অথচ গত 15 বছরে ছাত্রদল এবং যুবদল করা হিন্দু সম্প্রদায়ের প্রচুর লোক আছে তারা কাছে ফিরতে পারে না মাহমুদের তাদেরকে বাদ দিয়া লীগের দালাল ভারতীয় এজেন্ট বিপ্লবকে জন্মাষ্টমীর নাম দিয়া চট্টগ্রামের রাজনীতিতে থিতু করার চেষ্টায় মরিয়া খসু এবং সালাউদ্দিন চক্র ছবিতে দেখেন বিপ্লব",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "দালাল": 1,
+        "এজেন্ট": 1
+      },
+      "entities": [
+        "india_delhi",
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "I8RiAKvhZUg",
+      "upload_date": null,
+      "title": "Who will succeed Professor Yunus' government? Pinaki Bhattacharya || The Untold",
+      "view_count": 3000000,
+      "start_s": 502.56,
+      "timestamp": "08:22",
+      "url": "https://youtu.be/I8RiAKvhZUg?t=502",
+      "quote_bn": "তিনি খুনি হাসিনার আমলে যেভাবে বাংলাদেশকে লুটপাট করে দেলিয়া করে ফেলা হয়েছে তার শক্ত হাতে বিচার করতে চান। দ্বিতীয়ত দেশবাসীর সকল মৌলিক মানবিক এবং রাজনৈতিক অধিকার চিনায় নেওয়ার অপরাধে তিনি ফ্যাসিস্ট হাসিনার আওয়ামী লীগে শক্ত হাতে শাস্তি দিতে চান। তিন নাম্বার বাংলাদেশ স্বাধীন হওয়ার পরে",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "I8RiAKvhZUg",
+      "upload_date": null,
+      "title": "Who will succeed Professor Yunus' government? Pinaki Bhattacharya || The Untold",
+      "view_count": 3000000,
+      "start_s": 624.08,
+      "timestamp": "10:24",
+      "url": "https://youtu.be/I8RiAKvhZUg?t=624",
+      "quote_bn": "বিরুদ্ধে অবস্থান নিয়া এই গোষ্ঠীটি শত্রু ভাবাপন্ন ইন্ডিয়ার স্বার্থকে অগ্রাধিকার দিচ্ছে। প্রতিবেশী এই দেশটার পক্ষ নিয়া তাদের এজেন্ট হিসেবে বাংলাদেশ বিরোধী কার্যক্রমে লিপ্ত জনধিকৃত ফ্যাসিস্ট দলটিকে সঙ্গে নিয়া সকল দলের অংশগ্রহণের মধ্য দিয়া অন্তর্ভুক্তিমূলক জাতীয় সংসদ",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "এজেন্ট": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "L3A7_ELcaE4",
+      "upload_date": null,
+      "title": "Leader of the Rogues, Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 956.16,
+      "timestamp": "15:56",
+      "url": "https://youtu.be/L3A7_ELcaE4?t=956",
+      "quote_bn": "ইতিহাসের নিকৃষ্টতম খলনায়ক তার খুনি পাপি কন্যা শেখ হাসিনা মহা দুর্নীতি এবং দুর্বিত্ত প্ররায়ণ শেখ পরিবার এবং ফ্যাসিস্ট দল আওয়ামী লীগ দেশবাসীর কাছে ঘৃণিত নিকৃষ্ট ব্যর্থ শাসক মুজিবকে নানান মহিমায় মহিমান্বিত করে দলীয় সম্পত্তি এবং প্রশ্নহীন আনুগত্য প্রতিষ্ঠার ভয়ঙ্কর",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ফ্যাসিস্ট": 1,
+        "খুনি": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "l1qGSNUrMTU",
+      "upload_date": null,
+      "title": "ডাকসুতে শিবিরের ভূমিকম্প! বিএনপি কী শেষ? Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 61.36,
+      "timestamp": "01:01",
+      "url": "https://youtu.be/l1qGSNUrMTU?t=61",
+      "quote_bn": "দুঃস্বপ্ন বাঙ্গু প্রগতিশীল বা ভারত বা পশ্চিমাদের নাই। কিন্তু ঠিকভাবে নির্বাচন হইলে এইটা ফলাফল হবে বাংলাদেশের রাজনীতিতে সুদুরপ্রসারী। সেটা শুধু বাঙ্গু প্রগতিশীলরা না। সম্ভবত ইসলামপন্থীরাও ঠাও করতে পারতেছে না। যা বলছিলাম তাই হইছে। তাই না? এই ফলাফল বাংলাদেশের সেকুলার",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "বাঙ্গু": 2
+      },
+      "entities": [
+        "india_delhi",
+        "minorities_identity",
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "puHHqNQAswM",
+      "upload_date": null,
+      "title": "Is Sheikh Hasina coming the day after tomorrow!!?? Pinaki Bhattacharya || The Untold",
+      "view_count": 2100000,
+      "start_s": 202.03,
+      "timestamp": "03:22",
+      "url": "https://youtu.be/puHHqNQAswM?t=202",
+      "quote_bn": "আধ্যাত্মিক গুরুর নির্দেশে ও হাজার খানিক লোক সুইসাইড করে বাচ্চাও ছিল অনেককে নাকি জোর কইরা বিষ খাওয়ায়। গোপালগঞ্জে যারা আছেন তারা তাড়াতাড়ি ভাগেন আপনাদের জোর কইরা বিষ খাওয়ায় দিবে হাসিনা না আসলে এই জানোয়ার গুলা বলা যায় না পানির সাপলাও বিষ মিশায় দিতে পারে এগুলো তো জানোয়ার। হাসিনার জন্য জীবন দিতেছে অথচ ওই হাসিনা",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "জানোয়ার": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "ycAaTyDSn6M",
+      "upload_date": null,
+      "title": "Hasina Will Return in December || Pinaki Bhattacharya || The Untold",
+      "view_count": 2100000,
+      "start_s": 534.08,
+      "timestamp": "08:54",
+      "url": "https://youtu.be/ycAaTyDSn6M?t=534",
+      "quote_bn": "সংঘঠিত করার যে কাজটা দেশের প্রধান তিনটা দলের শীর্ষ নেতাদের ঐক্যবদ্ধভাবে এখনই শুরু করতে হবে। দেশে ফিরে আসার যে আশফালন খুনি হাসিনা করছে তা বাংলাদেশের গণতন্ত্রের নব অভিযাত্রার পথে সবচেয়ে বড় হুমকি। ঘাতক খুনি লুটারেরা ফিরে আসা মানে ফ্যাসিস দুঃশাসনের পুনঃপ্রবর্তন ঘটা। আমাদেরকে খুবই জোরের সাথে বলতে হবে যে শেখ",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "খুনি": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "ycAaTyDSn6M",
+      "upload_date": null,
+      "title": "Hasina Will Return in December || Pinaki Bhattacharya || The Untold",
+      "view_count": 2100000,
+      "start_s": 591.6,
+      "timestamp": "09:51",
+      "url": "https://youtu.be/ycAaTyDSn6M?t=591",
+      "quote_bn": "ট্রাইবুনালে মৃত্যুদন্ডপ্রাপ্ত আসামী খুনি হাসিনাকে বাংলাদেশেও ফেরাতে চায়। ইন্ডিয়া এই খুনিকে নিরাপদ আশ্রয় দিয়ে রাখছে। সেখান থেকে তাকে ধইরা বাইধা বাংলাদেশে প্রত্যাবর্তন বা প্রত্যাবর্ষণ করতে হবে। ইন্ডিয়া যদি সত্যিকার অর্থেই নবজাগ্রত বাংলাদেশের সাথে কর্ম উপযোগী সম্পর্ক গড়ে তুলতে চায় একটা ওয়ার্কিং",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "খুনি": 2
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "7EEmryRH8JQ",
+      "upload_date": null,
+      "title": "Is Hasina Held Captive in India? Pinaki Bhattacharya || The Untold",
+      "view_count": 1500000,
+      "start_s": 792.86,
+      "timestamp": "13:12",
+      "url": "https://youtu.be/7EEmryRH8JQ?t=792",
+      "quote_bn": "জিনিস দেখাই, এইটা বিএনপির বুদ্ধিজীবীদের দেখান যারা আওয়ামী লীগের মুক্তিযুদ্ধের চেতনাটা 24 এর পরে নিজের মুখে তুলে নিছেন। তারা দেখেন দানব সৃষ্টি করা কত সহজ। আওয়ামী ইতিহাসে এভাবেই জানোয়ার কিংবা দানব সৃষ্টি করা হয়েছে। হরে দরে এই আপনাদের পিএম ভাইয়া পর্যন্ত কেমন এক লহমায় জানোয়ার বানায় ফেলছে তারে! মানে",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "জানোয়ার": 2
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "bnp_tarique",
+        "minorities_identity"
+      ]
+    }
+  ],
+  "top_conspiratorial_segments": [
+    {
+      "video_id": "0bDs9RhygKU",
+      "upload_date": null,
+      "title": "Why Ishraque says Joy Bangla || Pinaki Bhattacharya || The Untold",
+      "view_count": 1600000,
+      "start_s": 379.36,
+      "timestamp": "06:19",
+      "url": "https://youtu.be/0bDs9RhygKU?t=379",
+      "quote_bn": "পারতেছে না। তাই এই নাটক দেখানো লাগিচ্ছে। এই নাটক দুনিয়ায় নতুন না। আরো অনেকে দেখাইছে। আর এই নাটক যে কাজ করিছে দুনিয়ায় কোথাও এর কোন নজির নাই। কই কই হইছে এই নাটক? এই কামার নাম জানলে অবাক হইবেন আসেন দেখি কই কই হইছে এই নাটক এই নাটক করতো বাংলার লুথারকিং এর মত",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "নাটক": 6
+      },
+      "entities": []
+    },
+    {
+      "video_id": "jy8i0QHoQTE",
+      "upload_date": null,
+      "title": "জেনারেল ওয়াকার কী সিসির মতো সরকার আনতে চায় ? Pinaki Bhattacharya || The Untold",
+      "view_count": 3900000,
+      "start_s": 773.36,
+      "timestamp": "12:53",
+      "url": "https://youtu.be/jy8i0QHoQTE?t=773",
+      "quote_bn": "হাসিনা সামরিক হেলিকপ্টার করে দেশ ছাড়ে কিন্তু নাটকটি সময়ের প্রেমে বিশ্বাসযোগ্যতা হারায় এটা নিছক 45 মিনিটের নাটক ছিল না হুট কইরা কিছু হয়নি জবনিকা পাতের বেশ কয়েক ঘন্টা আগে থেকেই এই নাটক সাজানো হয়েছিল যার প্রত্যেকটা মিনিটের হিসাব এবং বিবরণ এবং ঘটনার বিস্তারিত অবশ্যই আছে কখন হয়েছিল এই",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "নাটক": 3,
+        "সাজানো": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "A4P0AJoYdeM",
+      "upload_date": null,
+      "title": "Mirza Fakhrul's Presidency Is Not Confirmed || Pinaki Bhattacharya",
+      "view_count": 1200000,
+      "start_s": 268.24,
+      "timestamp": "04:28",
+      "url": "https://youtu.be/A4P0AJoYdeM?t=268",
+      "quote_bn": "হয়তো আজকালকার চেনাম্যানরা জানে না শুনেন এটা সাহেব শোনান এটা আমার কথা না এটা খোদ তারেক রহমানের কথা তারেক রহমানের মূল্যায়ন মির্জা ফখরুলের নিয়া শোনান >> না সমঝোতা হচ্ছে পর্দার আড়ালে পর্দার আড়ালে সমজতা হচ্ছে এবং সমজোতা হয়ে গেলে আস্তে আস্তে ছাড়া হবে হঠাৎ কিছু হয়ে যেতে পারে তো সমজোতা কারা হচ্ছে ওরা নিজেদের মত",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আড়ালে": 2,
+        "পর্দার আড়ালে": 2
+      },
+      "entities": [
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "aWeTiGXp6AU",
+      "upload_date": null,
+      "title": "You Are Hamlet, How Will You Find Your Way? Pinaki Bhattacharya || The Untold",
+      "view_count": 544000,
+      "start_s": 130.17,
+      "timestamp": "02:10",
+      "url": "https://youtu.be/aWeTiGXp6AU?t=130",
+      "quote_bn": "বাংলাদেশের এক মফস্বল শহরে এক স্কুল টিচার নাটকের দলে ম্যাকবেথের ক্লাস নিচ্ছেন। কারণ উনার দলের অভিনেতারা ঢাকার দেশসেরা অভিনেতাদের সাথে অভিনয় করবে। এইজন্যে। বাবাকে নিয়ে একটা ডকুমেন্টারি করছিলাম ওইখানে দেখেন ওই ক্লাস নেওয়ার কথা উনি বলতেছেন। >> নাটক কি? নাটক কেন? নাটক কাকে বলে? কেমন",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "নাটক": 4
+      },
+      "entities": []
+    },
+    {
+      "video_id": "mSDOAAvLqYk",
+      "upload_date": null,
+      "title": "বিপ্লবের কী অকালমৃত্যু হয়েছে ? ড. ইউনূস || Pinaki Bhattacharya || The Untold",
+      "view_count": 2700000,
+      "start_s": 311.92,
+      "timestamp": "05:11",
+      "url": "https://youtu.be/mSDOAAvLqYk?t=311",
+      "quote_bn": "বাড়ি থেকে গাল কাটা কামাল নামে এক দুর্বৃত্তকে গ্রেপ্তারের নাটক সাজায় এটা কিন্তু একটা নাটক ছিল গাল কাটা কামাল কার শিষ্য ছিল সেটাও আমি জানি যাই হোক সে গল্পে আর না যাই এই নাটকটা এরশাদের সামরিক কুয়ের পথ প্রশস্ত করে এবং এইটা পুরো করছিল ডিজিএফআই সাজাইছিল এরশাদ ক্ষমতা নেওয়ার আগে বিদেশী দূতদের মধ্যে একমাত্র ভারতীয়",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "নাটক": 3
+      },
+      "entities": [
+        "india_delhi",
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "7EEmryRH8JQ",
+      "upload_date": null,
+      "title": "Is Hasina Held Captive in India? Pinaki Bhattacharya || The Untold",
+      "view_count": 1500000,
+      "start_s": 637.26,
+      "timestamp": "10:37",
+      "url": "https://youtu.be/7EEmryRH8JQ?t=637",
+      "quote_bn": "নাই? এটা পুরাই একটা নাটক। ওই লোকটা ধরে তার পকেটে পেট্রোল, ব্যাগে বোমা সদৃশ বস্তু ধরা ভিডিও করা হইছে মনে হইতেছে না যে, ওই লোক ধরা পড়ার আগেই কাইন্দা দিবে? একেবারে হাসিনা এ জঙ্গি নাটক সাজাইতো। এইটাও নয়নের নেটওয়ার্কের নাটক। এই কাজটা নয়ন ঠিক হইতেছে না। তোমারে আমি খুব পছন্দ করি, কিন্তু এই কাজটা তোমার বন্ধ করতে",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "নাটক": 3
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "jfl4rSFwuwA",
+      "upload_date": null,
+      "title": "Hasina at Petrapole: What Is India’s True Strategy? | Pinaki Bhattacharya || The Untold",
+      "view_count": 910000,
+      "start_s": 432.65,
+      "timestamp": "07:12",
+      "url": "https://youtu.be/jfl4rSFwuwA?t=432",
+      "quote_bn": "বানাইছে। শত শত গাছ কাইটা রাস্তা ব্যারিকেড দিছে। প্রকাশ্যে দেশীয় অস্ত্র নিয়া মহড়া দিতেছে। বাচ্চাদের হাতে অস্ত্র তুইলা দিছে। গোপালীরা দেশীয় অস্ত্র বানানোর কারখানা পর্যন্ত বানায় ফেলছে। এই সবকিছু একটা বিশাল নাটকের স্ক্রিপ্ট। তাহলে নাটকটা কি?",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "নাটক": 2,
+        "স্ক্রিপ্ট": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "aWeTiGXp6AU",
+      "upload_date": null,
+      "title": "You Are Hamlet, How Will You Find Your Way? Pinaki Bhattacharya || The Untold",
+      "view_count": 544000,
+      "start_s": 49.7,
+      "timestamp": "00:49",
+      "url": "https://youtu.be/aWeTiGXp6AU?t=49",
+      "quote_bn": "করতেছো কেন করতেছো? না করলে কি হইতো? আজকের পর্বের নায়ক এই দ্বিতীয় প্রশ্নের মানুষ। তার হাতে কাজ আছে কিন্তু সে থামা আছে একটা প্রশ্নে। আজকে আমি একটা নাটকের প্রশ্ন নিয়ে আলাপ করব। কোন নাটক সেটা বলতেছি তার আগে নাটকের সাথে আমার সম্পর্কের কথাটা বলে নিই।",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "নাটক": 3
+      },
+      "entities": []
+    },
+    {
+      "video_id": "_n1FIQ2QYdg",
+      "upload_date": null,
+      "title": "I am disturbed, I am terrified || Caretaker Government 2024 || Pinaki Bhattacharya || The Untold",
+      "view_count": 3200000,
+      "start_s": 121.04,
+      "timestamp": "02:01",
+      "url": "https://youtu.be/_n1FIQ2QYdg?t=121",
+      "quote_bn": "হাবিব এসবি প্রধান মনির এডিশনাল আইজি আতিক বিপ্লব এসহ ডজন কুমার কুখ্যাত খুনি গ্রেপ্তার এড়িয়ে আয়ে এসে ঢাকা ক্যান্টনমেন্টে অবস্থান করছেন আমার কাছে খবর আছে গণঅভ্যুত্থান এবং বিপ্লবের প্রারম্ভিক সাফল্যের পর শুরুতেই যে সমস্ত",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "আমার কাছে খবর": 1,
+        "খবর আছে": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "pgOLLX07s0s",
+      "upload_date": null,
+      "title": "Is Tareque's time up? Where is Bangladesh heading? Pinaki Bhattacharya || The Untold",
+      "view_count": 2700000,
+      "start_s": 762.24,
+      "timestamp": "12:42",
+      "url": "https://youtu.be/pgOLLX07s0s?t=762",
+      "quote_bn": "পরিবেশটা সুন্দর না? এবার দেখেন আমি সাথে কি পেরেন। দেখেছেন মজার মজার কথা কই! আমি একটা টিভি নাটক লিখেছিলাম, [সশব্দ হাসি] এডা() দুইটা লিখেছিলাম আসলে। এডা নাটক তৈরি হয়েছিল, ওইটা টিভি দেখছিলেন আপনারা মেলা আগে, মনে হয় 2012 সালে। নায়ক হইছিল রাসুল ইসলাম",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "নাটক": 2
+      },
+      "entities": [
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "_Nk55sGxq0w",
+      "upload_date": null,
+      "title": "Was Dip Used as Bait in the Tahsif Murder? Pinaki Bhattacharya || The Untold",
+      "view_count": 1200000,
+      "start_s": 1382.56,
+      "timestamp": "23:02",
+      "url": "https://youtu.be/_Nk55sGxq0w?t=1382",
+      "quote_bn": "এটা লুকানো হইতেছে কিছু ঘাতককে লুকানো হইতেছে সেই এই ঘাতককে দীপ চেনে দীপকে টোপ হিসেবে ব্যবহার করা হইছে দীপকে কনফিডেন্স দেওয়া হইছে যে তারে বাঁচানো হইবে হাদির খুনি বেচা গেল তোমারে বাঁচানো তো কোন ব্যাপার না আমরা সব পারি সবগুলো ডট এবার মিলল নেত্রজের সাথে যুক্ত থাকা এই কেসটা",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "লুকানো": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "jfl4rSFwuwA",
+      "upload_date": null,
+      "title": "Hasina at Petrapole: What Is India’s True Strategy? | Pinaki Bhattacharya || The Untold",
+      "view_count": 910000,
+      "start_s": 1149.02,
+      "timestamp": "19:09",
+      "url": "https://youtu.be/jfl4rSFwuwA?t=1149",
+      "quote_bn": "সবকিছু খাপে খাপে মিলে যায়। ভারতমাতার সাজানো এই নাটকও গুরগুটিয়ার ঘটনার মতোই খাপে খাপে মিলে যাচ্ছে। তারেক রহমানের সরকার সামান্য কুকি-চিনের সাথে পারে না এরা ভারতের সাথে কি করবে নেগোসিয়েশন? সুবীর ভৌমিক যে কইলো তারেক রহমান লন্ডনে কি কি করিছে সব ফাস কইরা দিবো, তার কোন জবাব দিছে তারেক রহমানের সরকার? ইন্ডিটারে",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "সাজানো": 1,
+        "নাটক": 1
+      },
+      "entities": [
+        "india_delhi",
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "pgNS32Izj2E",
+      "upload_date": null,
+      "title": "Soldiers' Lives at Risk || A Heart-Wrenching Letter from Inside the Army || Pinaki Bhattacharya |...",
+      "view_count": 715000,
+      "start_s": 1109.44,
+      "timestamp": "18:29",
+      "url": "https://youtu.be/pgNS32Izj2E?t=1109",
+      "quote_bn": "ক্ষতিটা গোপন করে পিয়াস আর রিয়াফাতের নাম আমরা জানি জানি কারণ ট্যাংকের গলা ফাটছে ওটা লুকানো যায় নাই আইএসপি বিবৃতি দিছে পরদিন পত্রিকা ছাপছে সেই জন্য আমরা রাফসার কথা জানলাম কিন্তু একটা ছেলে যখন ব্যবসা দুপুরে দৌড়ের মাঝখানে পইড়া যায় তার জন্য কোন বিজ্ঞপ্তি নাই তো তার নাম",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "গোপন": 1,
+        "লুকানো": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "oIdH4hir3WU",
+      "upload_date": null,
+      "title": "The Secret Mystery of Sheikh Mujib's 6-Point Movement: Truth or Propaganda || Pinaki Bhattacharya...",
+      "view_count": 675000,
+      "start_s": 408.48,
+      "timestamp": "06:48",
+      "url": "https://youtu.be/oIdH4hir3WU?t=408",
+      "quote_bn": "ধরনের কথা থেকে পরিষ্কার বোঝা যায় যে বাংলাদেশকে ভারতের অর্থনৈতিক বাজার এবং পশ্চাৎভূমিতে পরিণত করার ষড়যন্ত্র ছিল ভারতীয় আধিপত্যবাদী নীলনকশার অন্তর্ভুক্ত। শুধু কি তাই? বাংলাদেশের অর্থনীতিকে সম্পূর্ণভাবে বাংলাদেশের উপরে ভারতীয় নিয়ন্ত্রণ নিশ্চিত করার খায়েশটাও পরিষ্কারভাবে ধরা পড়েছিল জনাব",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ষড়যন্ত্র": 1,
+        "নীলনকশা": 1
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "4nR_Nb-CgFs",
+      "upload_date": null,
+      "title": "Liberation War or War of Independence || Why is it Indian Religion || Pinaki Bhattacharya || The ...",
+      "view_count": 617000,
+      "start_s": 803.04,
+      "timestamp": "13:23",
+      "url": "https://youtu.be/4nR_Nb-CgFs?t=803",
+      "quote_bn": "হাতে স্বাধীনতার গল্প দখল। একই নকশা, একই কৌশল, একই স্ক্রিপ্ট রাইটার। আর একটা মজার জিনিস আছে। আসেন সেটা আবার বুঝে দেখি। আমাদের কি শেখানো হইলো? মুক্তিযুদ্ধের চেতনা হইতেছে বাঙালি জাতীয়তাবাদ ধর্মনিরপেক্ষতা। তাই না? কিন্তু এই যে মুক্তি শব্দটা কি ধর্মনিরপেক্ষ? তা তো না।",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "নকশা": 1,
+        "স্ক্রিপ্ট": 1
+      },
+      "entities": [
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "iKSzYN6pY8Q",
+      "upload_date": null,
+      "title": "The Many Evils of Hypocrite Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 409000,
+      "start_s": 248.64,
+      "timestamp": "04:08",
+      "url": "https://youtu.be/iKSzYN6pY8Q?t=248",
+      "quote_bn": "ষড়যন্ত্র বুঝতে হলে পুরা ষড়যন্ত্র বুঝতে হলে আরেকটু আগে যাইতে হবে আমাদের ভারতভাগের টাইম থেকে শুরু করতে হবে আসেন আল্লাহর নামে শুরু >> [মিউজিক] >> 1947 সালে পাকিস্তান এবং ভারত ব্রিটিশ সাম্রাজ্যের ডমিনিয়ান হিসেবে স্বাধীনতা",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "ষড়যন্ত্র": 2
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "iKSzYN6pY8Q",
+      "upload_date": null,
+      "title": "The Many Evils of Hypocrite Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "view_count": 409000,
+      "start_s": 2103.84,
+      "timestamp": "35:03",
+      "url": "https://youtu.be/iKSzYN6pY8Q?t=2103",
+      "quote_bn": "জানুয়ারিতে পূর্ব পাকিস্তানে আইসা মুজিবের সাথে দেখা করে তাদের পূর্বনির্ধারিত শর্ত অনুযায়ী মুজিবের তৈরি সংবিধান দেখতে চান। মুজিব সেটা দেখাইতে অস্বীকার করে। এইবার প্রথমবারের মত এ খান লীগের আসল বদমতলব বুঝতে পারে। ঠিক এই সময় ভারত তাদের পরিকল্পনা মত আরেকটা সাজানো নাটক",
+      "auto_en": "",
+      "score": 2,
+      "matched_terms": {
+        "সাজানো": 1,
+        "নাটক": 1
+      },
+      "entities": [
+        "india_delhi",
+        "media_institutions"
+      ]
+    }
+  ],
+  "top_prediction_segments": [
+    {
+      "video_id": "7EEmryRH8JQ",
+      "upload_date": null,
+      "title": "Is Hasina Held Captive in India? Pinaki Bhattacharya || The Untold",
+      "view_count": 1500000,
+      "start_s": 971.38,
+      "timestamp": "16:11",
+      "url": "https://youtu.be/7EEmryRH8JQ?t=971",
+      "quote_bn": "আসলে কি হয়েছিল? সিপাহী জনতা ভাই ভাইয়ের জনতা কোন জনতা ছিল? আপনি 7ই নভেম্বর নিয়া জাসদের ইতিহাস দেখবেন, বামেদের ইতিহাস দেখবেন, আওয়ামী লীগের ইতিহাস দেখবেন, প্রগতিশীলদের ইতিহাস দেখবেন কিন্তু আপনি এইটা জানবেন না যে এই জনতা কে ছিল? এইটা নিয়ে একটা ইন্টারেস্টিং আলাপ আছে গোলাম আজমের বইয়ে যা দেখলাম বইয়ে চতুর্থ খণ্ডে।",
+      "auto_en": "",
+      "score": 8,
+      "matched_terms": {
+        "দেখবেন": 4
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "rDDnrhWREtI",
+      "upload_date": null,
+      "title": "Bangladesh's National Anthem Must Be Changed || Pinaki Bhattacharya || The Untold",
+      "view_count": 687000,
+      "start_s": 1335.92,
+      "timestamp": "22:15",
+      "url": "https://youtu.be/rDDnrhWREtI?t=1335",
+      "quote_bn": "লড়াই শুধু গান বদলের না এটা ইতিহাস পুনরুদ্ধারের লড়াই বঙ্গভঙ্গ রদ আন্দোলনের চক্রান্ত উন্মোচনের লড়াই ভাঙ্গ প্রগতিশীলদের চাপানো ন্যাশনাল ভ্যালুজের মুখস ছিড়ে ফেলার সংগ্রাম এখনই সময় আসছে রঠাল লেখা ইতিহাসের বদলে নিজের কলমে নিজের ইতিহাস লেখার নিজের কলমে নিজের জাতীয়",
+      "auto_en": "",
+      "score": 7,
+      "matched_terms": {
+        "আসছে": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "C2Ke8054-TI",
+      "upload_date": null,
+      "title": "All Faults Lead to Ishraque || Ishraque Hossain || Pinaki Bhattacharya || The Untold",
+      "view_count": 807000,
+      "start_s": 1451.12,
+      "timestamp": "24:11",
+      "url": "https://youtu.be/C2Ke8054-TI?t=1451",
+      "quote_bn": "লাখ মানুষের জন্য 199 টা বেট পাইছি আর 100 টাকা জরিমানা পাইছি আর ঘুন্টিঘরে বন্দুক আসছে মন্ত্রী গেছে টিকটক হইছে রেকর্ড হইছে এসরবি আসছে পুলিশ আসছে ওইখান থেকে আস্তানা সরা গেছে জুরাইন গণস্থানের ধারে আর পুরিয়ার দাম ও 12 টাকা আছে যেকন জাতীয়",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "আসছে": 3
+      },
+      "entities": [
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "ChkLGU_WR6A",
+      "upload_date": null,
+      "title": "Awami League's arrogance will end tomorrow || Pinaki Bhattacharya || The Untold",
+      "view_count": 745000,
+      "start_s": 56.04,
+      "timestamp": "00:56",
+      "url": "https://youtu.be/ChkLGU_WR6A?t=56",
+      "quote_bn": "আপনাদের ভুল রাজনীতির ফল আপনারা পাইতেছেন। আপনার আমাদের সাহায্যের দরকার নাই। আপনি নিজে নিজেরে সাহায্য করেন। আগামীকাল সর্বদলীয় মিটিং ডাকেন। গণভোট আর জুলাই সনদ বাস্তবায়ন করেন। জাতি তো আপনাদেরকে বিশ্বাসঘাতক বলে জানে কারণ আপনারা নিজের মুখে বলছেন নির্বাচন যদি না দেয় সেইজন্যে যা কিছু বলছে আমরা মাইনা নিছি। আগামীকাল",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "আগামীকাল": 2
+      },
+      "entities": [
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "5VC8aup9tng",
+      "upload_date": null,
+      "title": "Who will win the election? Colonel Farooq's wife's prediction - Episode 01",
+      "view_count": 617000,
+      "start_s": 366.32,
+      "timestamp": "06:06",
+      "url": "https://youtu.be/5VC8aup9tng?t=366",
+      "quote_bn": "অনেকেই খেয়াল করেছে আমি আমার এপিসোডে বলেছি যে আই ডোন্ট সি যে বিএনপি ক্ষমতায় আসছে আমি এটা দেখি না। এবং আমার এখন আমি অনেকটাই নিশ্চিত যে সম্ভবত বিএনপি আগামী ক্ষমতা অনেকে মনে করতে পারে কিন্তু আগামীর ক্ষমতায় বিএনপি যদি ভোট ফেয়ার হয় তাহলে",
+      "auto_en": "",
+      "score": 6,
+      "matched_terms": {
+        "আগামী": 2,
+        "আসছে": 1
+      },
+      "entities": [
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "l1qGSNUrMTU",
+      "upload_date": null,
+      "title": "ডাকসুতে শিবিরের ভূমিকম্প! বিএনপি কী শেষ? Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 644.4,
+      "timestamp": "10:44",
+      "url": "https://youtu.be/l1qGSNUrMTU?t=644",
+      "quote_bn": "রাস্তা হয়ে ওঠে আর কখন হয় না সে হিসাবটা জানতে হবে আপনি যদি বিজয়কে ক্ষমতা পর্যন্ত নিয়ে যাইতে চান প্রত্যেকটা পদক্ষেপ এখন হিসাব কইরা মাইপা ফেলতে হবে আমি বিজয়ের আনন্দে আত্মহারা হইতে নিষেধ করছি কারণ আগামীকাল থেকাই শত্রুরা বিপুল বিক্রমে ঝাপায় পড়বে আমাদের উপরে প্রচুর টাকা পয়সা নিয়া বাজেট নিয়া পুরা",
+      "auto_en": "",
+      "score": 5,
+      "matched_terms": {
+        "আগামীকাল": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "IaTK3nSCmDo",
+      "upload_date": null,
+      "title": "Which Border Will Hasina Slip Through: Plan Leaked || Pinaki Bhattacharya || The Untold",
+      "view_count": 3100000,
+      "start_s": 120.67,
+      "timestamp": "02:00",
+      "url": "https://youtu.be/IaTK3nSCmDo?t=120",
+      "quote_bn": "অবরুদ্ধ করে রাখা হয়েছে। জননেত্রী শেখ হাসিনা ইতিমধ্যেই ঘোষণা করেছেন যে আগামী ডিসেম্বরের মধ্যেই তিনি বাংলাদেশে প্রত্যাবর্তন করবেন আপনারা সেভাবেই প্রস্তুতি নেন। >> দেখেছেন? খেয়াল করলে দেখবেন গোয়াইন নদী দিয়ে আইসে আবার আবার নদী দিয়ে ফিরা গেছে। সীমান্ত বেশি দূরে না ওইখান থেইকা।",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আগামী": 1,
+        "দেখবেন": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "IaTK3nSCmDo",
+      "upload_date": null,
+      "title": "Which Border Will Hasina Slip Through: Plan Leaked || Pinaki Bhattacharya || The Untold",
+      "view_count": 3100000,
+      "start_s": 350.93,
+      "timestamp": "05:50",
+      "url": "https://youtu.be/IaTK3nSCmDo?t=350",
+      "quote_bn": "আকাশে ঢুকিছে। বিমান বাহিনী কইছে এগুলো ইন্ডিয়ান ড্রোন, ব্যবস্থা নিছে, ড্রোনগুলা ফিরা গেছে। এর আগেও ড্রোন আসছে একটা দুইটা করে, এবার আসছে ঝাঁকে ঝাঁকে। ইন্ডিয়া কইছে এগুলো পাখি। ওরে আমার ওরে ওরে! মানে বুঝেছেন তো? পুরা সীমান্তে যেন একটা সাতসাদ রব কইরা যায় ড্রোন নিয়া। এখন সবাই মাটিতে চোখ না রাইখা আকাশে চোখ রাখবে।",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "RQ1Nb2mpqJE",
+      "upload_date": null,
+      "title": "Is BNP now just an extortion party? || What is the future of the workers? Pinaki Bhattacharya || ...",
+      "view_count": 3100000,
+      "start_s": 486.32,
+      "timestamp": "08:06",
+      "url": "https://youtu.be/RQ1Nb2mpqJE?t=486",
+      "quote_bn": "অনেকে রাজা উজির মারে না আমি অমুক আমি তমুক প্রচুর জ্ঞানের কথা বলে ওর একটা linkedন প্রোফাইল খুঁজে বের করবেন তাইলে বুঝবেন যে ও আসলে প্রফেশনালি পেশাগতভাবে সে কি করে কোথায় করে কাদের সাথে কাজ করে তার নেটওয়ার্কের মধ্যে কারা কারা আছে এটা দেখবেন এটা খুব জরুরি আপনি অনেক দেখবেন",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "দেখবেন": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "eEjfHr0Qa5g",
+      "upload_date": null,
+      "title": "Not BNP, Jamaat, or NCP—Who Is Coming to Power? Pinaki Bhattacharya || The Untold",
+      "view_count": 3100000,
+      "start_s": 22.16,
+      "timestamp": "00:22",
+      "url": "https://youtu.be/eEjfHr0Qa5g?t=22",
+      "quote_bn": "আগামী ফেব্রুয়ারিতে নির্বাচন হবে কিনা তা নিয়ে অনেকের সন্দেহ আছে আমারও আছে এর মধ্যে নাসিরউদ্দিন পাটুরি তো ঘোষণা দিছে যে ফেব্রুয়ারিতে নিরবা হবেই না। তবে আমি সবাইকে ফেব্রুয়ারিতে নির্বাচনের টার্গেট নিয়ে প্রস্তুতি নিতে বলি। এটা না বললে আবার বিএনপিওলারা বলবে আমি নির্বাচন পিছাইতে চাই। তবে নির্বাচনে কি হবে তা",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আগামী": 1,
+        "হবেই": 1
+      },
+      "entities": [
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "1jIWH-IqBoU",
+      "upload_date": null,
+      "title": "BNP gives it to Bakshali's egg || Pinaki Bhattacharya || The Untold",
+      "view_count": 2900000,
+      "start_s": 662.16,
+      "timestamp": "11:02",
+      "url": "https://youtu.be/1jIWH-IqBoU?t=662",
+      "quote_bn": "এবার বলেন এই যে ভারত ঘেসার বাম এলিমেন্ট গুলা কই থেকে বাইর হইতেছে বিএনপির মধ্যে থেকে আর প্রমিনেন্স পাইতেছে এত মিডিয়া কাভারেজ পাইতেছে এইখানেই আছে বিএনপির আগামী নির্বাচনের দাবির প্রশ্ন বিএনপির আগামী নির্বাচন এটা ইন্ডিয়ান গেই এবার কইবেন যে কইলেই হইলো আমি কোন অনুমান করে কথা বলি না আপনি দেখেন বিনা সিক্রেট কি",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আগামী": 2
+      },
+      "entities": [
+        "india_delhi",
+        "bnp_tarique",
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "FLK7R2MquQ4",
+      "upload_date": null,
+      "title": "\"Waker is trembling!\" What is his future? Pinaki Bhattacharya || The Untold",
+      "view_count": 2900000,
+      "start_s": 582.48,
+      "timestamp": "09:42",
+      "url": "https://youtu.be/FLK7R2MquQ4?t=582",
+      "quote_bn": "এইসবের মধ্যে মূল ভূমিকা পালন করছে সেনাবাহিনীর কর্মকর্তারা। >> ওইখানে নিয়ে দুইটা লোক আইছিল হোম করে বলল তোরে পার করে দিব। তারপরে তারপরে তুই ওই জায়গায় কতদিন থাকবি? আবার আমরা তো আবার ব্যাগ নিয়ে আসব। >> ওরা আবার ওই যে ওই দেশ থেকে কারা যেন আসছে স্যার। আপনার ওদের ইন্ডিয়ানরা আসছে। ওরা",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": [
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "BHia6WVDR8Y",
+      "upload_date": null,
+      "title": "Will Iran be defeated? Pinaki Bhattacharya || The Untold",
+      "view_count": 2600000,
+      "start_s": 828.0,
+      "timestamp": "13:48",
+      "url": "https://youtu.be/BHia6WVDR8Y?t=828",
+      "quote_bn": "আমেরিকান জেনারেলরা। আর দুই নাম্বার দিছে রাজধানী পতন মানে রাষ্ট্রে পতন না। তেহরান দখল হলেও সরকার পূর্বাঞ্চলে সরে যা যুদ্ধ চালাইতে পারে। ইতিহাসে বহুবার দেখা গেছে রাজধানী হারা রাষ্ট্র লড়াই চালায় গেছে। মস্কোতেই তাই হইছে। নেপোলিয়ন গেছে মস্কো দখল করছে। ওরা চলে গেছে দূরে। পরে আবার ফিরে আসছে এবং নেপোলিয়ন ওই রাশিয়ার",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "BTY7srvu018",
+      "upload_date": null,
+      "title": "What is the secret conversation between Vikas Noora and Cookie Chin? Pinaki Bhattacharya || The U...",
+      "view_count": 2400000,
+      "start_s": 62.4,
+      "timestamp": "01:02",
+      "url": "https://youtu.be/BTY7srvu018?t=62",
+      "quote_bn": "নাই। আপনি হাজার হাজার ফেসবুক পোস্ট দেখবেন। সয়ে সয় ভিডিও দেখবেন এই ঘটনা নিয়া। তাদের মূল কথা হইতেছে সন্ত্রাসীদের আস্তানা ধ্বংস করে দাও। জামাতে ইসলাম বলতেছে সেনা ক্যাম্প বাড়াও। সেনা ক্যাম্প কেমনে বাড়াবে? পাহাড়ে তো আমাদের একটা পুরা ডিভিশন আছে, 24 পদাতিক ডিভিশন। একটা ডিভিশনে প্রায় 120 টার মত",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "দেখবেন": 2
+      },
+      "entities": [
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "l1qGSNUrMTU",
+      "upload_date": null,
+      "title": "ডাকসুতে শিবিরের ভূমিকম্প! বিএনপি কী শেষ? Pinaki Bhattacharya || The Untold",
+      "view_count": 2400000,
+      "start_s": 626.32,
+      "timestamp": "10:26",
+      "url": "https://youtu.be/l1qGSNUrMTU?t=626",
+      "quote_bn": "বলতেছে আগামী জাতীয় নির্বাচনে বিএনপির বিজয় এখন অনিশ্চিত এনসিপিও আর রাজনীতিতে জায়গা করে নিতে পারবে না তবে ধরেন মুজাহিদুল ইসলাম সেলিমরাও জিতছিল ডাকসুতে মাহমুদুর রহমান মান্নারাও জিতছিল কিন্তু জাসদ বাসদ বা সিপিবি ক্ষমতায় গেছে যায় নাই কেন আর কখন এই ডাকসু আগামীর ক্ষমতার",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আগামী": 2
+      },
+      "entities": [
+        "bnp_tarique",
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "3R0a2Q_eS2w",
+      "upload_date": null,
+      "title": "Asif the Prince of Corruption || Asif Mahmud Shojib Bhuyian || Pinaki Bhattacharya || The Untold",
+      "view_count": 2300000,
+      "start_s": 660.8,
+      "timestamp": "11:00",
+      "url": "https://youtu.be/3R0a2Q_eS2w?t=660",
+      "quote_bn": "পইড়া শুনাইতে তো খর্চা নাই সংখ্যা কোথায় থেকে আসছে অভিযোগ কোথা থেকে আসছে এটা খুজতে তো সময় লাগে তালিকা পশুতে খর্চা নাই আসলে তদন্ত করতে সত্যিকারের একটা অভিযোগ সাবস্টেনশিয়েট করা যেটাকে বলে সেটা সাবস্টেনশিয়েট করতে তো মাথা জিনিস থাকা লাগে টাইম লাগে এনার্জি লাগে খোঁজা লাগে",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "puHHqNQAswM",
+      "upload_date": null,
+      "title": "Is Sheikh Hasina coming the day after tomorrow!!?? Pinaki Bhattacharya || The Untold",
+      "view_count": 2100000,
+      "start_s": 1006.44,
+      "timestamp": "16:46",
+      "url": "https://youtu.be/puHHqNQAswM?t=1006",
+      "quote_bn": "হয়। এই যে শুনেন, >> অত্যন্ত বেদনাদায়ক প্রতিবেশী রাষ্ট্র আমি প্রতিবেশী রাজ্যের মুখ্যমন্ত্রী যে ধরনের ছবি ভিডিও আসছে, ফোনও তো আসছে আমার সঙ্গে তো যোগাযোগ আছে অনেকের তারা খুব উদ্বিগ্ন >> দেখেছেন? বারবার ইন্ডিয়া আকাশসীমা লঙ্ঘন করতেছে। সীমান্তের ট্রেন্চ বাংকার",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "yvCMMpGpPkQ",
+      "upload_date": null,
+      "title": "মির্জা ফখরুলে খ্যাছে দিল্লির সালসা || Pinaki Bhattacharya || The Untold",
+      "view_count": 2100000,
+      "start_s": 1186.0,
+      "timestamp": "19:46",
+      "url": "https://youtu.be/yvCMMpGpPkQ?t=1186",
+      "quote_bn": "এর ছায়ায় লুকায় থাকে এক একটা রাজনৈতিক ষড়যন্ত্র একটা দুর্নীতির ইতিহাস এখন সময় আসছে গলা ছেড়ে বলার এদেশ কারো বাপের না পারিবারিক ব্যবসা না এদেশের জমি গ্যাস শিক্ষা বোর্ড সবই জনগণের সম্পদ আর এই সম্পদের হিসাব চাই জবাব চাই বাম ডান না ন্যায় অন্যায়ের মাপকাঠিতে কারণ আজ",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "ipwRxZhXw3o",
+      "upload_date": null,
+      "title": "Garment Sector in Turmoil: Is Bangladesh Heading Towards a Sri Lanka-like Crisis? || Pinaki Bhatt...",
+      "view_count": 1400000,
+      "start_s": 903.84,
+      "timestamp": "15:03",
+      "url": "https://youtu.be/ipwRxZhXw3o?t=903",
+      "quote_bn": "ভাইরা সাড়ে সাত বিলিয়ন হয়ে যাবে ডলার। এই বছরে জুলাই মাসে বিদেশ থেকে কত টাকা ধার আসছে জানেন? যা ধার আসছে শোধ করতে হয়েছে তার আড়াই গুণ মানে যেই বছরগুলোতে কিস্তির বোঝা সবচেয়ে ভারী ঠিক সেই সময় সরকার কম সুদের ঋণ ছাইড়া 8 শতাংশ সুদের ঋণ",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "9H8bD0m-R9M",
+      "upload_date": "20261114",
+      "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+      "view_count": 1347670,
+      "start_s": 1000.3,
+      "timestamp": "16:40",
+      "url": "https://youtu.be/9H8bD0m-R9M?t=1000",
+      "quote_bn": "করতে পারবে। এই আওয়ামী লীগকে কেন বিএনপি নির্মূল করতে পারবে না জানেন? প্রথম কারণ আগেও পারে নাই। জিয়ার আমলেই তো নির্মূল হয়ে যাইতো 75 এর 15 আগস্টের পরে। করে নাই। নিয়ে আসছে হাসিনাকে জিয়াউর রহমানই। বিএনপি আর আওয়ামী লীগ দুইটাই এই",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 1
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "1vLxeH3o8Qk",
+      "upload_date": null,
+      "title": "Sifat is in jail, why is Chata Rashed rewarded? Pinaki Bhattacharya || The Untold",
+      "view_count": 1300000,
+      "start_s": 60.16,
+      "timestamp": "01:00",
+      "url": "https://youtu.be/1vLxeH3o8Qk?t=60",
+      "quote_bn": "টাকা কি গাছে ধরে বাচ্চা হ্যা >> বলে এই মাসে তার বাসায় বিদ্যুৎ বিল আসছে 4000 টাকা তার আগের মাসে 5000 তারপরে গালি দেয় রাত সাড়েটটায় পুলিশ বাসা থেকে তুলে নেয়া যায় পরদিন দুপুরবেলা গাজীপুর মেট্রোপলিটন আদালত তারে কারাগারে পাঠায়",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 1,
+        "এই মাসে": 1
+      },
+      "entities": [
+        "army_security",
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "1vLxeH3o8Qk",
+      "upload_date": null,
+      "title": "Sifat is in jail, why is Chata Rashed rewarded? Pinaki Bhattacharya || The Untold",
+      "view_count": 1300000,
+      "start_s": 216.88,
+      "timestamp": "03:36",
+      "url": "https://youtu.be/1vLxeH3o8Qk?t=216",
+      "quote_bn": "খুললে না। কিন্তু থাপ্পড়ের দুই বছর আগে কিন্তু ফ্রান্সের প্রেসিডেন্টকে গালি দেওয়ার অপরাধটা আইন থেকে তুলে দিছে। সিফাতকে গ্রেফতার করে কিন্তু খানতে হয়নি। এখন সরকারের লেসপেন্সার আসছে সিফাতের দাবি যে ভুল এটা প্রমাণ করতে আর আসছে গ সময় টিভি যে সময় টিভি জুলায়ে হাসিনার খুন",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "_Nk55sGxq0w",
+      "upload_date": null,
+      "title": "Was Dip Used as Bait in the Tahsif Murder? Pinaki Bhattacharya || The Untold",
+      "view_count": 1200000,
+      "start_s": 911.12,
+      "timestamp": "15:11",
+      "url": "https://youtu.be/_Nk55sGxq0w?t=911",
+      "quote_bn": "এক জায়গায় কইছে যে তাসফ বাসার নিচে রাইখা আসছে আরেক জায়গায় কইছে তাসিফ অন্যদিকে গেছে কোথায় গেছে জানে না এখন সিসিটিভির সাথে মিলান দপ গ্যারেজে আসছে 6টা 24 এ দুইজন বাইর হইছে 6টা 31 এপ কইতেছে দেখা হইছে 9য়টায় আড়াই ঘন্টা কোথা কোথায় গেল? দ্বিতীয় বয়ান",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "_Nk55sGxq0w",
+      "upload_date": null,
+      "title": "Was Dip Used as Bait in the Tahsif Murder? Pinaki Bhattacharya || The Untold",
+      "view_count": 1200000,
+      "start_s": 990.88,
+      "timestamp": "16:30",
+      "url": "https://youtu.be/_Nk55sGxq0w?t=990",
+      "quote_bn": "খুবই স্বাভাবিকভাবে আসছে শোনেন তার কথা লাস্ট মনে হয় দুইটা 35 সাব ফোন দিছে ফোনে আমি ফোন কাটে দিছি যে ওইতো আসছে পরে চাবি নিয়ে যাইয়া গেট খুলে দিছি একাই আসছিল মোটরসাইকেলে না গাড়ি >> মোটরসাইকেলে তোমার মোটরসাইকেলটা কোথায় >> নিচে আসছি আছে মানে কি অবস্থায় আসছিল মানে >> কোন সাড়া ছিল না",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "n-qAWIYBMR4",
+      "upload_date": null,
+      "title": "BNP removed China from Teesta project under India's pressure",
+      "view_count": 1100000,
+      "start_s": 699.84,
+      "timestamp": "11:39",
+      "url": "https://youtu.be/n-qAWIYBMR4?t=699",
+      "quote_bn": "তিস্তা মহাপরিকল্পনা হবেই ইন্ডিয়ারে দেখায় দেখায় হবে। ওইখানে এসে চাইনিজরা থাকবে। আপনারা না পেলে অন্যরা ক্ষমতায় আইসা করবে। কিন্তু এটা হবেই ইনশাআল্লাহ। ইনকিলাব জিন্দাবাদ।",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "হবেই": 2
+      },
+      "entities": []
+    },
+    {
+      "video_id": "jfl4rSFwuwA",
+      "upload_date": null,
+      "title": "Hasina at Petrapole: What Is India’s True Strategy? | Pinaki Bhattacharya || The Untold",
+      "view_count": 910000,
+      "start_s": 274.33,
+      "timestamp": "04:34",
+      "url": "https://youtu.be/jfl4rSFwuwA?t=274",
+      "quote_bn": "ছবি ভিডিও আসছে ফোনও তো আসছে আমার সঙ্গে তো যোগাযোগ আছে অনেকের তারা খুব উদ্বিগ্ন >> বিজেপি পেট্রোপলে মঞ্চ বানাইতেছে হাসিনা আইসবে কইয়া উঠি যাইয়া বক্তৃতা দিবি >> এখন বাংলাদেশটা যা আছে আফগানিস্তান পাকিস্তানের থেকেও ভয়ংকর হবে হাসিনার ব্যাপারে আমাদের সমস্ত রাজনৈতিক দল ঐক্যবদ্ধ তারা",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "XN6pwYLfYOk",
+      "upload_date": null,
+      "title": "Mirza Fakhrul’s Sharia Law Phobia || Pinaki Bhattacharya || The Untold",
+      "view_count": 753000,
+      "start_s": 179.28,
+      "timestamp": "02:59",
+      "url": "https://youtu.be/XN6pwYLfYOk?t=179",
+      "quote_bn": "থেকে আমাদের যে সিভিল লটা আসছে কমন ল এটা এংলো আমেরিকান ট্রেডিশন থেকে আসছে। কানন ল এটা খ্রিস্টান চার্চের আইন। এবং এই কানন লয়ের ভূমিকা আছে বৈশ্বিক আইন কাঠামো তৈরি করার ক্ষেত্রে। প্রাচীন হিন্দু আইন এটার বৈশ্বিক আইন কাঠামো তৈরি করার ক্ষেত্রে ভূমিকা আছে। আইন এটাও তো ভূমিকা আছে। আইন",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আসছে": 2
+      },
+      "entities": [
+        "minorities_identity"
+      ]
+    },
+    {
+      "video_id": "B1qSAbPQDCg",
+      "upload_date": null,
+      "title": "হাসিনাকে কেন যেতেই হবে ? Pinaki Bhattacharya || The Untold || পুনঃপ্রচার",
+      "view_count": 246000,
+      "start_s": 203.52,
+      "timestamp": "03:23",
+      "url": "https://youtu.be/B1qSAbPQDCg?t=203",
+      "quote_bn": "হয়ে তার বদলের জন্য সক্রিয় হয়ে ওঠে। হাসিনার পতন হবেই। এই অনিবার্যতায় বিশ্বাস করে বসে থাকলে আমার কর্তাসত্তা জাগ্রত না হলে হাসিনার পতন হবে কিভাবে? হাসিনার শাসন তো এমনিতেই হাওয়ায় মিলিয়ে যাবে না। আন্তর্জাতিক রাজনীতিতে",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "হবেই": 1,
+        "পতন হবে": 1
+      },
+      "entities": [
+        "sheikh_hasina_al"
+      ]
+    },
+    {
+      "video_id": "B1qSAbPQDCg",
+      "upload_date": null,
+      "title": "হাসিনাকে কেন যেতেই হবে ? Pinaki Bhattacharya || The Untold || পুনঃপ্রচার",
+      "view_count": 246000,
+      "start_s": 420.48,
+      "timestamp": "07:00",
+      "url": "https://youtu.be/B1qSAbPQDCg?t=420",
+      "quote_bn": "লড়াই কিভাবে করতে হয়, বিপ্লব কিভাবে নির্মাণ করতে হয় সেইটা জানা না পর্যন্ত বিপ্লব হবে না। আর এ কাজটা সহজ নয় যে হাতের তুড়িতেই করে ফেলবেন আগামীকাল। কিন্তু আপনি পারবেন যদি জানেন কিভাবে কাজটা করতে হয়।",
+      "auto_en": "",
+      "score": 4,
+      "matched_terms": {
+        "আগামীকাল": 1
+      },
+      "entities": []
+    },
+    {
+      "video_id": "HUzOh-9PY58",
+      "upload_date": null,
+      "title": "Dr. Yunus's Government on the Path to Failure || Pinaki Bhattacharya || The Untold",
+      "view_count": 5900000,
+      "start_s": 40.4,
+      "timestamp": "00:40",
+      "url": "https://youtu.be/HUzOh-9PY58?t=40",
+      "quote_bn": "বলে আসতেছি চুপ্পু থেকে শুরু করে হাসিনার নিয়োগ দেওয়া ব্যক্তিদের বাইর করে না দেওয়ার ফল আমরা পাচ্ছি এবং পাইতে থাকবো এর আগে শীর্ষ আদালতের মাধ্যমে কু করার চেষ্টা হয়েছিল আগামীতে এ ধরনের চক্রান্ত চলতেই থাকবে কেউ যদি মনে করে থাকেন পরাজিত ফ্যাসিস্টরা এবং তাদের প্রভু ভারত সবকিছু মেনে নিয়ে বসে থাকবে তাইলে কিন্তু বোকার",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "আগামী": 1
+      },
+      "entities": [
+        "india_delhi",
+        "sheikh_hasina_al",
+        "media_institutions"
+      ]
+    },
+    {
+      "video_id": "HUzOh-9PY58",
+      "upload_date": null,
+      "title": "Dr. Yunus's Government on the Path to Failure || Pinaki Bhattacharya || The Untold",
+      "view_count": 5900000,
+      "start_s": 433.28,
+      "timestamp": "07:13",
+      "url": "https://youtu.be/HUzOh-9PY58?t=433",
+      "quote_bn": "নাই এ লড়াই কি আকাশ থেকে পড়ছে হঠাৎ করে বিজয় আসছে আবু সাঈদ যে বুক চিতায় দাঁড়াইছে এই দাঁড়ানোটা প্রথম কে দাঁড়াইছে বাংলাদেশে দেখেন তো এই ছবিটা গার্ডিয়ানে ছাপা হয়েছিল বিএনপি কর্মী তারা এইভাবে অসংখ্যবার দাঁড়াইছে মুক্তিযুদ্ধে যেভাবে আওয়ামী লীগ কুক্ষিগত করেছিল জনতার বিজয়কে আওয়ামী বিজয়",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "আসছে": 1
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "bnp_tarique"
+      ]
+    },
+    {
+      "video_id": "DR-mZMKwwNE",
+      "upload_date": null,
+      "title": "কেমন হলো নতুন অন্তর্বর্তীকালীন সরকার ? Pinaki Bhattacharya || The Untold",
+      "view_count": 4300000,
+      "start_s": 499.44,
+      "timestamp": "08:19",
+      "url": "https://youtu.be/DR-mZMKwwNE?t=499",
+      "quote_bn": "নিয়ে পরে কথা বলব এখন বরং দেখি প্রফেসর ইউনুসকে দ্রুত কি কি পদক্ষেপ নিতে হবে আমরা মনে করি ডক্টর মোহাম্মদ কে অতি দ্রুত পাঁচটা পদক্ষেপ নিতে হবে আগামীকালই একটা জাতীয় কমিশন ঘোষণা করে এই গণঅভ্যুত্থানের বিভিন্ন পর্যায়ে মানে হাসিনা সরকার ক্ষমতা নেওয়ার পর হতাহত",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "আগামীকাল": 1
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "yunus_interim"
+      ]
+    },
+    {
+      "video_id": "DR-mZMKwwNE",
+      "upload_date": null,
+      "title": "কেমন হলো নতুন অন্তর্বর্তীকালীন সরকার ? Pinaki Bhattacharya || The Untold",
+      "view_count": 4300000,
+      "start_s": 540.24,
+      "timestamp": "09:00",
+      "url": "https://youtu.be/DR-mZMKwwNE?t=540",
+      "quote_bn": "তিনি মানে প্রফেসর ইউনুস বর্তমান প্রশাসনের বিভিন্ন পর্যায় থেকে বাধার মুখে পড়বেন সেই জন্য দ্রুত আইন-শৃঙ্খলা পরিস্থিতির উন্নতি সাধনের জন্য আগামী 24 ঘন্টার মধ্যে তাকে সারাদেশের সকল পর্যায়ে বৈষম্যবিরোধী সংগ্রাম কমিটি গড়ে তোলার ডাক দিতে হবে পুলিশ বিভাগের সকল সদস্যদেরকে তাদের কর্মস্থলে ফিরে আসার আহ্বান জানানোর পাশাপাশি স্থানীয় জনগণকে",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "আগামী": 1
+      },
+      "entities": [
+        "yunus_interim",
+        "army_security"
+      ]
+    },
+    {
+      "video_id": "xOIMHBQ3OLs",
+      "upload_date": null,
+      "title": "বিএনপিকে ক্ষমতায় আসতে দেয়া যাবেনা || Pinaki Bhattacharya || The Untold",
+      "view_count": 3300000,
+      "start_s": 935.44,
+      "timestamp": "15:35",
+      "url": "https://youtu.be/xOIMHBQ3OLs?t=935",
+      "quote_bn": "চালান আটক করা হয় 2004 সালের পহেলা এপ্রিল রাতে তো প্রভুপাদ হঠাৎ কইরা দুর্নীতি বিশেষজ্ঞ থেকে রাজনৈতিক ষড়যন্ত্র বিশেষজ্ঞ হয়ে গেল ব্যাখ্যা করতে আসছে 10 টা কষ্ট মামলা নিয়া তো 10 টা কষ্ট মামলার ব্যাপারে আমাদের প্রভুপাদের দেখা যাচ্ছে যে আমাদের দেশে মানুষের উপরে ভরসা কম তাই সব সূত্র হচ্ছে ভারতীয় গোয়েন্দারা যারা 10 টা কষ্টের দোষ চাপায়া",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "আসছে": 1
+      },
+      "entities": [
+        "india_delhi"
+      ]
+    },
+    {
+      "video_id": "eEjfHr0Qa5g",
+      "upload_date": null,
+      "title": "Not BNP, Jamaat, or NCP—Who Is Coming to Power? Pinaki Bhattacharya || The Untold",
+      "view_count": 3100000,
+      "start_s": 454.72,
+      "timestamp": "07:34",
+      "url": "https://youtu.be/eEjfHr0Qa5g?t=454",
+      "quote_bn": "যে নির্বাচনে জরিপ এ প্র্যাক্টিক্যাল ফলাফলটা কি? প্রথম ফল হইতেছে বিএনপি আগামী সরকার গঠন করতে পারছে কিনা? এটা বিরাট সন্দেহের মধ্যে পড়ে গেল। ধরেন এনসিপি আর জামাত ঐক্য হইলো। ওইদিকে বিএনপি নিজের ভোটের সাথে আওয়ামী লীগের ভোট আর জাপার ভোট মিলে একটা হাড্ডা দিয়ে লড়াই হইলো। তাও কি বিএনপি বা এনসিপি জামাত ক্ষমতায় আসতে",
+      "auto_en": "",
+      "score": 3,
+      "matched_terms": {
+        "আগামী": 1
+      },
+      "entities": [
+        "sheikh_hasina_al",
+        "bnp_tarique",
+        "jamaat_islamist"
+      ]
+    }
+  ],
+  "entity_chronology": {
+    "bnp_tarique": [
+      {
+        "video_id": "ydTb3bwqeVY",
+        "upload_date": "20260808",
+        "title": "শেখ হাসিনারে ডিসেম্বরে ফিরাবে কারা? || Pinaki Bhattacharya || The Untold",
+        "view_count": 901382,
+        "start_s": 745.0,
+        "timestamp": "12:25",
+        "url": "https://youtu.be/ydTb3bwqeVY?t=745",
+        "quote_bn": "করতে হবে ইন্ডিয়ারে চাইপা ধরতে হবে কচ্ছপের কামড় দিয়া ধরতে হবে যেন সরকার আরো শক্ত পজিশন নিতে পারে ইন্ডিয়ার বিরুদ্ধে তারেক রহমান যেন ইন্ডিয়ায় না যায় এই ব্যবস্থাও করতে হবে আমন্ত্রণ পাইছে কিন্তু না যায় যেন বিএনপি তো বিবৃতি দিছে বিএনপিকে ইন্ডিয়ান হাই কমিশন ঘেরাও করতে পারবে সরকারি থেকে",
+        "auto_en": "",
+        "entity_hits": 3,
+        "rhetoric_hits": 1,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "ঘেরাও": 1
+          }
+        }
+      },
+      {
+        "video_id": "9H8bD0m-R9M",
+        "upload_date": "20261114",
+        "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+        "view_count": 1347670,
+        "start_s": 1000.3,
+        "timestamp": "16:40",
+        "url": "https://youtu.be/9H8bD0m-R9M?t=1000",
+        "quote_bn": "করতে পারবে। এই আওয়ামী লীগকে কেন বিএনপি নির্মূল করতে পারবে না জানেন? প্রথম কারণ আগেও পারে নাই। জিয়ার আমলেই তো নির্মূল হয়ে যাইতো 75 এর 15 আগস্টের পরে। করে নাই। নিয়ে আসছে হাসিনাকে জিয়াউর রহমানই। বিএনপি আর আওয়ামী লীগ দুইটাই এই",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "নির্মূল": 2
+          },
+          "prediction_markers": {
+            "আসছে": 1
+          }
+        }
+      },
+      {
+        "video_id": "9H8bD0m-R9M",
+        "upload_date": "20261114",
+        "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+        "view_count": 1347670,
+        "start_s": 405.69,
+        "timestamp": "06:45",
+        "url": "https://youtu.be/9H8bD0m-R9M?t=405",
+        "quote_bn": "ভোট চাই >> আরো দেখেন >> আওয়ামী লীগ বিএনপি ভাই ভাই ধানের শীষে ভোট চাই >> তারপরে দেখেন কি কইতেছে বিএনপি কখনোই আপনাদের বিরুদ্ধে মামলা হামলা করবে না দেখেন >> বিএনপি কোন ভাবে আপনাদের বিরুদ্ধে মামলা হামলা কোন ষড়যন্ত্র করবে না আপনারা আমাদের সাথে থাকেন >> দেখেছেন",
+        "auto_en": "",
+        "entity_hits": 3,
+        "rhetoric_hits": 1,
+        "matched_terms": {
+          "conspiratorial_insider": {
+            "ষড়যন্ত্র": 1
+          }
+        }
+      },
+      {
+        "video_id": "bGnZ7tw_SYc",
+        "upload_date": "20261117",
+        "title": "ওয়াকারের হাতে ক্ষমতা চায় ইন্ডিয়া, তারেক দুধভাত || Pinaki Bhattacharya || The Untold",
+        "view_count": 2843406,
+        "start_s": 765.3,
+        "timestamp": "12:45",
+        "url": "https://youtu.be/bGnZ7tw_SYc?t=765",
+        "quote_bn": "ইন্ডিয়ার কথা শুইনা এখন সবাই মনে করে যে এটা বিএনপি সামলা বিএনপির অনেকে করার চেষ্টা করে জামাত কেন প্রতিরোধ করে না জামাত কেন লাগবে প্রতিরোধ করতে যাবে? পুরো রাষ্ট্রযন্ত্র আছে, পুলিশ আছে, আর্মি আছে, বিজিবি আছে, র‍্যাব তো রাইখা দিছে কারে সামলানোর জন্য রাইখা তো সামলাক সামলাইতে পারে না কেন এবার একটা কথা বলি খুব ইন্টারেস্টং যেই",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "প্রতিরোধ": 2
+          }
+        }
+      },
+      {
+        "video_id": "bGnZ7tw_SYc",
+        "upload_date": "20261117",
+        "title": "ওয়াকারের হাতে ক্ষমতা চায় ইন্ডিয়া, তারেক দুধভাত || Pinaki Bhattacharya || The Untold",
+        "view_count": 2843406,
+        "start_s": 1279.7,
+        "timestamp": "21:19",
+        "url": "https://youtu.be/bGnZ7tw_SYc?t=1279",
+        "quote_bn": "আওয়ামী লীগের যখন রাষ্ট্রীয় ক্ষমতা ছিল, কোষাগার ছিল, টাকা ছিল, ব্যবসায়ী ছিল, সেনাবাহিনী ছিল অস্ত্রাগার, ছিল তখন লীগের বিরুদ্ধে যুদ্ধ করতে বিএনপিকে লাগছে, এটা সত্য এখন ক্ষমতার বাইরে পলাতক আওয়ামী লীগ; ওর সাথে যুদ্ধ করার জন্য বিএনপির সাথে আমাদের ঐক্যের দরকার নাই যখন প্রয়োজন পড়বে, তখন আমরা বিএনপির",
+        "auto_en": "",
+        "entity_hits": 3,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "যুদ্ধ": 2
+          }
+        }
+      }
+    ],
+    "army_security": [
+      {
+        "video_id": "bGnZ7tw_SYc",
+        "upload_date": "20261117",
+        "title": "ওয়াকারের হাতে ক্ষমতা চায় ইন্ডিয়া, তারেক দুধভাত || Pinaki Bhattacharya || The Untold",
+        "view_count": 2843406,
+        "start_s": 765.3,
+        "timestamp": "12:45",
+        "url": "https://youtu.be/bGnZ7tw_SYc?t=765",
+        "quote_bn": "ইন্ডিয়ার কথা শুইনা এখন সবাই মনে করে যে এটা বিএনপি সামলা বিএনপির অনেকে করার চেষ্টা করে জামাত কেন প্রতিরোধ করে না জামাত কেন লাগবে প্রতিরোধ করতে যাবে? পুরো রাষ্ট্রযন্ত্র আছে, পুলিশ আছে, আর্মি আছে, বিজিবি আছে, র‍্যাব তো রাইখা দিছে কারে সামলানোর জন্য রাইখা তো সামলাক সামলাইতে পারে না কেন এবার একটা কথা বলি খুব ইন্টারেস্টং যেই",
+        "auto_en": "",
+        "entity_hits": 3,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "প্রতিরোধ": 2
+          }
+        }
+      },
+      {
+        "video_id": "bGnZ7tw_SYc",
+        "upload_date": "20261117",
+        "title": "ওয়াকারের হাতে ক্ষমতা চায় ইন্ডিয়া, তারেক দুধভাত || Pinaki Bhattacharya || The Untold",
+        "view_count": 2843406,
+        "start_s": 1092.7,
+        "timestamp": "18:12",
+        "url": "https://youtu.be/bGnZ7tw_SYc?t=1092",
+        "quote_bn": ">> পুলিশ এখানে আপনার ভেঙে পড়েছে এখন পুলিশ সরকারি স্থাপনাগুলো রক্ষা করার চেষ্টা করছে আজকে ওইখানে স্বেচ্ছাসেবক দলের সভাপতি জসীমের বাড়ি আগুন দেয়া হয়েছে হ্যাঁ রেজাউলের বাড়ি আগুন দেয়া হয়েছে >> এখন টুঙ্গিপাড়াতে অবস্থান করছে।",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "আগুন": 2
+          }
+        }
+      }
+    ],
+    "jamaat_islamist": [
+      {
+        "video_id": "bGnZ7tw_SYc",
+        "upload_date": "20261117",
+        "title": "ওয়াকারের হাতে ক্ষমতা চায় ইন্ডিয়া, তারেক দুধভাত || Pinaki Bhattacharya || The Untold",
+        "view_count": 2843406,
+        "start_s": 765.3,
+        "timestamp": "12:45",
+        "url": "https://youtu.be/bGnZ7tw_SYc?t=765",
+        "quote_bn": "ইন্ডিয়ার কথা শুইনা এখন সবাই মনে করে যে এটা বিএনপি সামলা বিএনপির অনেকে করার চেষ্টা করে জামাত কেন প্রতিরোধ করে না জামাত কেন লাগবে প্রতিরোধ করতে যাবে? পুরো রাষ্ট্রযন্ত্র আছে, পুলিশ আছে, আর্মি আছে, বিজিবি আছে, র‍্যাব তো রাইখা দিছে কারে সামলানোর জন্য রাইখা তো সামলাক সামলাইতে পারে না কেন এবার একটা কথা বলি খুব ইন্টারেস্টং যেই",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "প্রতিরোধ": 2
+          }
+        }
+      }
+    ],
+    "india_delhi": [
+      {
+        "video_id": "ydTb3bwqeVY",
+        "upload_date": "20260808",
+        "title": "শেখ হাসিনারে ডিসেম্বরে ফিরাবে কারা? || Pinaki Bhattacharya || The Untold",
+        "view_count": 901382,
+        "start_s": 453.6,
+        "timestamp": "07:33",
+        "url": "https://youtu.be/ydTb3bwqeVY?t=453",
+        "quote_bn": "স্বাধীন বাংলাদেশের বিরুদ্ধে বিদেশের মাটিতে বসে আনুষ্ঠানিকভাবে যুদ্ধ করে গেছে আমাদের সেনাবাহিনীর সাথে বছরের পর বছর 75 থেকে 77 পর্যন্ত ইন্ডিয়ার মেঘালয় আসাম সীমান্ত এলাকায় ঘাঁটি স্থাপন করছিল বিএসএফ সাহায্য করতো অস্ত্র দিত হাসিনার প্রত্যক্ষ সমর্থন ছিল হাসিনা চিঠিতে যোগাযোগ রাখতো কাদের সিদ্দিকীর",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 1,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "যুদ্ধ": 1
+          }
+        }
+      },
+      {
+        "video_id": "3waEaqy8NWA",
+        "upload_date": "20261028",
+        "title": "দুই নৌকায় বিম্পির পা: শুকাইবে না টুক্কির ঘা || তারেক রহমান জাপান সফর || Pinaki Bhattacharya",
+        "view_count": 1030055,
+        "start_s": 240.19,
+        "timestamp": "04:00",
+        "url": "https://youtu.be/3waEaqy8NWA?t=240",
+        "quote_bn": ">> অভিভাবক না, বাংলাদেশ একটা রাস্তা। গত পর্বে কইছিলাম না, মোদি আর তাকাইসির যৌথ বিবৃতিতে আমাদের নামই নাই! আমরা সংশ্লিষ্ট অংশীদার, অভিভাবক রে দিল্লি মানে নাই, কিন্তু রাস্তারে মানবে। রাস্তার কোন মত থাকে না তো, তার উপর দিয়ে শুধু মাল যায়। আর এই রাস্তার নকশা জাপান",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 1,
+        "matched_terms": {
+          "conspiratorial_insider": {
+            "নকশা": 1
+          }
+        }
+      },
+      {
+        "video_id": "9H8bD0m-R9M",
+        "upload_date": "20261114",
+        "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+        "view_count": 1347670,
+        "start_s": 940.8,
+        "timestamp": "15:40",
+        "url": "https://youtu.be/9H8bD0m-R9M?t=940",
+        "quote_bn": "নিয়ে ইন্ডিয়া পলায় গেছিল ইন্ডিয়া তাদের আশ্রয় দিছিল এবং বাংলাদেশের বিরুদ্ধে যুদ্ধ করত বর্ডার ক্রস করে এসে মারপিট করত থানা জ্বালায় দিত গুলি গোলা করত জিয়া যেই কুতে মারা গেছিল সেটাতেও যুক্ত ছিল রক্ষীবাহিনীর লোক খালেদা জিয়ার আমলে হাসিনা তো বলছিল এক দিনের জন্য শান্তিতে থাকতে দেবে না দেও নাই 1991 থেকে 96 সালে ওই মেয়াদে 176 দিন হরতাল করছে আওয়ামী",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 1,
+        "matched_terms": {
+          "mobilization_urgency": {
+            "যুদ্ধ": 1
+          }
+        }
+      }
+    ],
+    "minorities_identity": [
+      {
+        "video_id": "3waEaqy8NWA",
+        "upload_date": "20261028",
+        "title": "দুই নৌকায় বিম্পির পা: শুকাইবে না টুক্কির ঘা || তারেক রহমান জাপান সফর || Pinaki Bhattacharya",
+        "view_count": 1030055,
+        "start_s": 1103.4,
+        "timestamp": "18:23",
+        "url": "https://youtu.be/3waEaqy8NWA?t=1103",
+        "quote_bn": "সেটা আমাদের কর্পোরেশনের জন্য লাভজনক কিন্তু হইছে তা কি? লোন দিচ্ছে জায়গা, বানানো কন্ট্রাক্ট পাবে আরেক জাপানি কর্পোরেশন কিন্তু ওন করবে লায়বিলিটি কার? বাঙ্গু সরকারের এবং প্রফিট আসুক কি লস আসুক বাঙ্গু সরকারকে জনগণের ট্যাক্সের টাকা থিকা এইসব ইনসটলমেন্ট শোধ করতে হবে। জাপানের সবাই তার টাকা পেয়ে যাবে কিন্তু",
+        "auto_en": "",
+        "entity_hits": 2,
+        "rhetoric_hits": 2,
+        "matched_terms": {
+          "outgroup_delegitimization": {
+            "বাঙ্গু": 2
+          }
+        }
+      }
+    ],
+    "yunus_interim": []
+  }
+}

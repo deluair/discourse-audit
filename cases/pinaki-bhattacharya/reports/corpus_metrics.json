@@ -1,0 +1,908 @@
+{
+  "case": "pinaki-bhattacharya",
+  "speaker": "Pinaki Bhattacharya",
+  "catalog": {
+    "n_catalog": 1203,
+    "total_views": 1040622189,
+    "short_videos": 60,
+    "avg_views": 947743.3415300547
+  },
+  "transcribed_count": 94,
+  "total_words_analyzed": 250503,
+  "date_range": {
+    "min": "20260808",
+    "max": "20261117"
+  },
+  "overall_rates_per_1k_words": {
+    "outgroup_delegitimization": {
+      "mean": 1.8,
+      "median": 1.19,
+      "max": 9.66
+    },
+    "mobilization_urgency": {
+      "mean": 3.48,
+      "median": 2.38,
+      "max": 31.14
+    },
+    "conspiratorial_insider": {
+      "mean": 0.62,
+      "median": 0.32,
+      "max": 6.11
+    },
+    "epistemic_citation": {
+      "mean": 1.96,
+      "median": 1.3
+    },
+    "prediction_markers": {
+      "mean": 1.39,
+      "median": 1.05
+    },
+    "claim_to_citation_ratio": {
+      "mean": 9.13,
+      "median": 5.07
+    }
+  },
+  "short_vs_standard": {
+    "short_le_5m": {
+      "count": 2,
+      "median_views": 739500,
+      "mean_outgroup_rate": 2.98,
+      "mean_mobilization_rate": 23.07,
+      "mean_conspiratorial_rate": 0.0,
+      "mean_citation_rate": 1.25,
+      "mean_prediction_rate": 4.71
+    },
+    "standard_gt_5m": {
+      "count": 92,
+      "median_views": 1400000,
+      "mean_outgroup_rate": 1.78,
+      "mean_mobilization_rate": 3.05,
+      "mean_conspiratorial_rate": 0.63,
+      "mean_citation_rate": 1.98,
+      "mean_prediction_rate": 1.32
+    }
+  },
+  "pearson_r_with_log10_views": {
+    "outgroup_rate": 0.046,
+    "mobilization_rate": -0.211,
+    "conspiratorial_rate": -0.079,
+    "citation_rate": -0.017,
+    "prediction_rate": -0.12,
+    "duration_s": -0.071
+  },
+  "top_terms_by_category": {
+    "mobilization_urgency": [
+      [
+        "যুদ্ধ",
+        229
+      ],
+      [
+        "হিসাব",
+        134
+      ],
+      [
+        "আগুন",
+        95
+      ],
+      [
+        "রাস্তায়",
+        64
+      ],
+      [
+        "লড়াই",
+        57
+      ],
+      [
+        "সংগ্রাম",
+        28
+      ],
+      [
+        "চূড়ান্ত",
+        24
+      ],
+      [
+        "প্রতিরোধ",
+        21
+      ],
+      [
+        "নির্মূল",
+        18
+      ],
+      [
+        "বদলা",
+        13
+      ],
+      [
+        "বয়কট",
+        11
+      ],
+      [
+        "ফয়সালা",
+        10
+      ],
+      [
+        "প্রতিশোধ",
+        9
+      ],
+      [
+        "শেষ করে",
+        8
+      ],
+      [
+        "আগামীকাল",
+        8
+      ],
+      [
+        "ঘেরাও",
+        7
+      ],
+      [
+        "আজই",
+        1
+      ],
+      [
+        "হুশিয়ারি",
+        1
+      ],
+      [
+        "খতম",
+        1
+      ],
+      [
+        "উচ্ছেদ",
+        1
+      ]
+    ],
+    "epistemic_citation": [
+      [
+        "আইন",
+        212
+      ],
+      [
+        "মন্ত্রণালয়",
+        60
+      ],
+      [
+        "সংবিধানের",
+        51
+      ],
+      [
+        "রিপোর্ট",
+        34
+      ],
+      [
+        "ধারা",
+        27
+      ],
+      [
+        "দলিল",
+        20
+      ],
+      [
+        "সূত্র",
+        19
+      ],
+      [
+        "প্রতিবেদন",
+        18
+      ],
+      [
+        "গবেষণা",
+        14
+      ],
+      [
+        "পরিসংখ্যান",
+        10
+      ],
+      [
+        "বিবিসি",
+        9
+      ],
+      [
+        "ডকুমেন্ট",
+        7
+      ],
+      [
+        "নথি",
+        7
+      ],
+      [
+        "গেজেট",
+        3
+      ],
+      [
+        "নিউইয়র্ক টাইমস",
+        2
+      ],
+      [
+        "আল জাজিরা",
+        1
+      ],
+      [
+        "আদালতের রায়",
+        1
+      ]
+    ],
+    "prediction_markers": [
+      [
+        "আসছে",
+        138
+      ],
+      [
+        "দেখবেন",
+        66
+      ],
+      [
+        "আগামী",
+        47
+      ],
+      [
+        "হবেই",
+        15
+      ],
+      [
+        "এই মাসে",
+        8
+      ],
+      [
+        "আগামীকাল",
+        8
+      ],
+      [
+        "অচিরেই",
+        7
+      ],
+      [
+        "পতন হবে",
+        4
+      ],
+      [
+        "শেষ হয়ে যাবে",
+        1
+      ],
+      [
+        "পরশু",
+        1
+      ]
+    ],
+    "outgroup_delegitimization": [
+      [
+        "ফ্যাসিস্ট",
+        104
+      ],
+      [
+        "খুনি",
+        95
+      ],
+      [
+        "বাঙ্গু",
+        62
+      ],
+      [
+        "এজেন্ট",
+        38
+      ],
+      [
+        "দালাল",
+        34
+      ],
+      [
+        "বাকশালী",
+        33
+      ],
+      [
+        "গোলাম",
+        23
+      ],
+      [
+        "ফ্যাসিবাদী",
+        18
+      ],
+      [
+        "শয়তান",
+        9
+      ],
+      [
+        "ষড়যন্ত্রকারী",
+        6
+      ],
+      [
+        "জানোয়ার",
+        6
+      ],
+      [
+        "মীরজাফর",
+        6
+      ],
+      [
+        "ভারতের দালাল",
+        5
+      ],
+      [
+        "দেশদ্রোহী",
+        4
+      ],
+      [
+        "দালালি",
+        4
+      ],
+      [
+        "চামচা",
+        3
+      ],
+      [
+        "গণহত্যাকারী",
+        2
+      ],
+      [
+        "বিশ্বাসঘাতক",
+        1
+      ],
+      [
+        "ক্রীতদাস",
+        1
+      ],
+      [
+        "গাদ্দার",
+        1
+      ]
+    ],
+    "conspiratorial_insider": [
+      [
+        "নাটক",
+        66
+      ],
+      [
+        "ষড়যন্ত্র",
+        34
+      ],
+      [
+        "গোপন",
+        20
+      ],
+      [
+        "লুকানো",
+        9
+      ],
+      [
+        "আড়ালে",
+        8
+      ],
+      [
+        "চক্রান্ত",
+        7
+      ],
+      [
+        "নকশা",
+        7
+      ],
+      [
+        "সাজানো",
+        7
+      ],
+      [
+        "স্ক্রিপ্ট",
+        6
+      ],
+      [
+        "ফাঁস",
+        5
+      ],
+      [
+        "পর্দার আড়ালে",
+        4
+      ],
+      [
+        "খবর আছে",
+        4
+      ],
+      [
+        "নীলনকশা",
+        1
+      ],
+      [
+        "ফাঁদ",
+        1
+      ],
+      [
+        "আমার কাছে খবর",
+        1
+      ],
+      [
+        "জানতে পেরেছি",
+        1
+      ]
+    ]
+  },
+  "entity_cooccurrence_videos": {
+    "india_delhi": {
+      "sheikh_hasina_al": 61,
+      "media_institutions": 53,
+      "army_security": 51,
+      "bnp_tarique": 45,
+      "minorities_identity": 44,
+      "yunus_interim": 37,
+      "jamaat_islamist": 28
+    },
+    "sheikh_hasina_al": {
+      "media_institutions": 62,
+      "india_delhi": 61,
+      "bnp_tarique": 58,
+      "army_security": 58,
+      "minorities_identity": 49,
+      "yunus_interim": 42,
+      "jamaat_islamist": 36
+    },
+    "bnp_tarique": {
+      "sheikh_hasina_al": 58,
+      "media_institutions": 50,
+      "india_delhi": 45,
+      "army_security": 43,
+      "minorities_identity": 40,
+      "jamaat_islamist": 33,
+      "yunus_interim": 32
+    },
+    "yunus_interim": {
+      "sheikh_hasina_al": 42,
+      "media_institutions": 38,
+      "india_delhi": 37,
+      "army_security": 36,
+      "bnp_tarique": 32,
+      "minorities_identity": 26,
+      "jamaat_islamist": 24
+    },
+    "jamaat_islamist": {
+      "sheikh_hasina_al": 36,
+      "bnp_tarique": 33,
+      "army_security": 31,
+      "media_institutions": 31,
+      "india_delhi": 28,
+      "minorities_identity": 25,
+      "yunus_interim": 24
+    },
+    "army_security": {
+      "sheikh_hasina_al": 58,
+      "india_delhi": 51,
+      "media_institutions": 48,
+      "bnp_tarique": 43,
+      "minorities_identity": 38,
+      "yunus_interim": 36,
+      "jamaat_islamist": 31
+    },
+    "minorities_identity": {
+      "sheikh_hasina_al": 49,
+      "india_delhi": 44,
+      "media_institutions": 43,
+      "bnp_tarique": 40,
+      "army_security": 38,
+      "yunus_interim": 26,
+      "jamaat_islamist": 25
+    },
+    "media_institutions": {
+      "sheikh_hasina_al": 62,
+      "india_delhi": 53,
+      "bnp_tarique": 50,
+      "army_security": 48,
+      "minorities_identity": 43,
+      "yunus_interim": 38,
+      "jamaat_islamist": 31
+    }
+  },
+  "quarterly_evolution": {
+    "2026-Q3": {
+      "count": 1,
+      "median_views": 901382,
+      "mean_outgroup_rate": 2.22,
+      "mean_mobilization_rate": 7.21,
+      "mean_conspiratorial_rate": 0.0,
+      "mean_citation_rate": 1.67,
+      "mean_prediction_rate": 1.67,
+      "entity_rate_per_1k": {
+        "india_delhi": 12.76,
+        "sheikh_hasina_al": 17.2,
+        "bnp_tarique": 4.44,
+        "yunus_interim": 0.0,
+        "jamaat_islamist": 0.55,
+        "army_security": 1.11,
+        "minorities_identity": 0.55,
+        "media_institutions": 2.77
+      }
+    },
+    "2026-Q4": {
+      "count": 7,
+      "median_views": 1257346,
+      "mean_outgroup_rate": 1.11,
+      "mean_mobilization_rate": 5.14,
+      "mean_conspiratorial_rate": 0.23,
+      "mean_citation_rate": 0.82,
+      "mean_prediction_rate": 0.94,
+      "entity_rate_per_1k": {
+        "india_delhi": 4.82,
+        "sheikh_hasina_al": 9.84,
+        "bnp_tarique": 6.72,
+        "yunus_interim": 1.75,
+        "jamaat_islamist": 1.26,
+        "army_security": 2.74,
+        "minorities_identity": 1.68,
+        "media_institutions": 2.2
+      }
+    }
+  },
+  "top_anomaly_videos": [
+    {
+      "video_id": "ChkLGU_WR6A",
+      "upload_date": null,
+      "title": "Awami League's arrogance will end tomorrow || Pinaki Bhattacharya || The Untold",
+      "duration_s": 116,
+      "view_count": 745000,
+      "word_count": 289,
+      "outgroup_rate": 3.46,
+      "mobilization_rate": 31.142,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.0,
+      "prediction_rate": 6.92,
+      "claim_to_citation_ratio": 12.0,
+      "anomaly_z": 2.375
+    },
+    {
+      "video_id": "jfl4rSFwuwA",
+      "upload_date": null,
+      "title": "Hasina at Petrapole: What Is India’s True Strategy? | Pinaki Bhattacharya || The Untold",
+      "duration_s": 1539,
+      "view_count": 910000,
+      "word_count": 3441,
+      "outgroup_rate": 3.778,
+      "mobilization_rate": 3.487,
+      "conspiratorial_rate": 5.231,
+      "citation_rate": 0.291,
+      "prediction_rate": 1.162,
+      "claim_to_citation_ratio": 47.0,
+      "anomaly_z": 1.568
+    },
+    {
+      "video_id": "aWeTiGXp6AU",
+      "upload_date": null,
+      "title": "You Are Hamlet, How Will You Find Your Way? Pinaki Bhattacharya || The Untold",
+      "duration_s": 2019,
+      "view_count": 544000,
+      "word_count": 4912,
+      "outgroup_rate": 1.629,
+      "mobilization_rate": 3.257,
+      "conspiratorial_rate": 6.107,
+      "citation_rate": 0.0,
+      "prediction_rate": 0.814,
+      "claim_to_citation_ratio": 58.0,
+      "anomaly_z": 1.486
+    },
+    {
+      "video_id": "_n1FIQ2QYdg",
+      "upload_date": null,
+      "title": "I am disturbed, I am terrified || Caretaker Government 2024 || Pinaki Bhattacharya || The Untold",
+      "duration_s": 572,
+      "view_count": 3200000,
+      "word_count": 1166,
+      "outgroup_rate": 8.576,
+      "mobilization_rate": 2.573,
+      "conspiratorial_rate": 2.573,
+      "citation_rate": 0.858,
+      "prediction_rate": 0.0,
+      "claim_to_citation_ratio": 16.0,
+      "anomaly_z": 1.438
+    },
+    {
+      "video_id": "VOZY4lWVsVg",
+      "upload_date": null,
+      "title": "বাকশালী বধু দিল্লিদাসি শামা ওবায়েদের কিচ্ছা || Pinaki Bhattacharya || The Untold",
+      "duration_s": 1021,
+      "view_count": 1100000,
+      "word_count": 2278,
+      "outgroup_rate": 9.658,
+      "mobilization_rate": 3.951,
+      "conspiratorial_rate": 0.878,
+      "citation_rate": 1.317,
+      "prediction_rate": 1.756,
+      "claim_to_citation_ratio": 12.333,
+      "anomaly_z": 1.349
+    },
+    {
+      "video_id": "jy8i0QHoQTE",
+      "upload_date": null,
+      "title": "জেনারেল ওয়াকার কী সিসির মতো সরকার আনতে চায় ? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1806,
+      "view_count": 3900000,
+      "word_count": 4214,
+      "outgroup_rate": 5.933,
+      "mobilization_rate": 1.661,
+      "conspiratorial_rate": 2.373,
+      "citation_rate": 0.237,
+      "prediction_rate": 0.712,
+      "claim_to_citation_ratio": 45.0,
+      "anomaly_z": 1.176
+    },
+    {
+      "video_id": "S8T6BkArtaM",
+      "upload_date": null,
+      "title": "Who are the India-loyal generals with Waker in the mission to bring back Hasina || Pinaki Bhattac...",
+      "duration_s": 1723,
+      "view_count": 956000,
+      "word_count": 3567,
+      "outgroup_rate": 8.691,
+      "mobilization_rate": 2.803,
+      "conspiratorial_rate": 1.121,
+      "citation_rate": 1.402,
+      "prediction_rate": 0.0,
+      "claim_to_citation_ratio": 9.0,
+      "anomaly_z": 1.124
+    },
+    {
+      "video_id": "sz-vJ81al4M",
+      "upload_date": "20261106",
+      "title": "মুসলমানরা ট্রাম্পরে হারায় নাই, তাইলে কারা? Pinaki Bhattacharya || The Untold",
+      "duration_s": 875,
+      "view_count": 849892,
+      "word_count": 1334,
+      "outgroup_rate": 0.0,
+      "mobilization_rate": 19.49,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.0,
+      "prediction_rate": 0.75,
+      "claim_to_citation_ratio": 27.0,
+      "anomaly_z": 1.038
+    },
+    {
+      "video_id": "rDDnrhWREtI",
+      "upload_date": null,
+      "title": "Bangladesh's National Anthem Must Be Changed || Pinaki Bhattacharya || The Untold",
+      "duration_s": 1391,
+      "view_count": 687000,
+      "word_count": 3075,
+      "outgroup_rate": 5.854,
+      "mobilization_rate": 3.902,
+      "conspiratorial_rate": 0.65,
+      "citation_rate": 0.325,
+      "prediction_rate": 1.951,
+      "claim_to_citation_ratio": 38.0,
+      "anomaly_z": 0.938
+    },
+    {
+      "video_id": "VZiG9PYXifI",
+      "upload_date": null,
+      "title": "Let’s have the final showdown with the fascists today || Pinaki Bhattacharya || The Untold",
+      "duration_s": 177,
+      "view_count": 734000,
+      "word_count": 400,
+      "outgroup_rate": 2.5,
+      "mobilization_rate": 15.0,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 2.5,
+      "prediction_rate": 2.5,
+      "claim_to_citation_ratio": 8.0,
+      "anomaly_z": 0.898
+    },
+    {
+      "video_id": "KjDsD52n_L8",
+      "upload_date": null,
+      "title": "The final victory has not come yet || Pinaki Bhattacharya || The Untold",
+      "duration_s": 813,
+      "view_count": 2300000,
+      "word_count": 1302,
+      "outgroup_rate": 6.144,
+      "mobilization_rate": 2.304,
+      "conspiratorial_rate": 2.304,
+      "citation_rate": 3.072,
+      "prediction_rate": 0.768,
+      "claim_to_citation_ratio": 3.75,
+      "anomaly_z": 0.871
+    },
+    {
+      "video_id": "L3A7_ELcaE4",
+      "upload_date": null,
+      "title": "Leader of the Rogues, Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "duration_s": 1760,
+      "view_count": 2400000,
+      "word_count": 3774,
+      "outgroup_rate": 7.949,
+      "mobilization_rate": 2.915,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 1.59,
+      "prediction_rate": 0.53,
+      "claim_to_citation_ratio": 7.167,
+      "anomaly_z": 0.778
+    },
+    {
+      "video_id": "BHia6WVDR8Y",
+      "upload_date": null,
+      "title": "Will Iran be defeated? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1182,
+      "view_count": 2600000,
+      "word_count": 2860,
+      "outgroup_rate": 0.35,
+      "mobilization_rate": 11.538,
+      "conspiratorial_rate": 0.35,
+      "citation_rate": 0.0,
+      "prediction_rate": 1.399,
+      "claim_to_citation_ratio": 39.0,
+      "anomaly_z": 0.636
+    },
+    {
+      "video_id": "4nR_Nb-CgFs",
+      "upload_date": null,
+      "title": "Liberation War or War of Independence || Why is it Indian Religion || Pinaki Bhattacharya || The ...",
+      "duration_s": 1001,
+      "view_count": 617000,
+      "word_count": 1999,
+      "outgroup_rate": 1.501,
+      "mobilization_rate": 8.004,
+      "conspiratorial_rate": 1.501,
+      "citation_rate": 0.0,
+      "prediction_rate": 1.501,
+      "claim_to_citation_ratio": 25.0,
+      "anomaly_z": 0.634
+    },
+    {
+      "video_id": "3AD4cqkD8QU",
+      "upload_date": null,
+      "title": "Ghazwatul Hind has begun || Pinaki Bhattacharya || The Untold",
+      "duration_s": 521,
+      "view_count": 1200000,
+      "word_count": 1101,
+      "outgroup_rate": 0.0,
+      "mobilization_rate": 15.441,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.908,
+      "prediction_rate": 0.0,
+      "claim_to_citation_ratio": 17.0,
+      "anomaly_z": 0.624
+    },
+    {
+      "video_id": "9H8bD0m-R9M",
+      "upload_date": "20261114",
+      "title": "আওয়ামী লীগরে কেন বিএনপি ছাড় দিতেছে ? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1524,
+      "view_count": 1347670,
+      "word_count": 2912,
+      "outgroup_rate": 5.495,
+      "mobilization_rate": 4.808,
+      "conspiratorial_rate": 0.343,
+      "citation_rate": 2.404,
+      "prediction_rate": 1.717,
+      "claim_to_citation_ratio": 5.143,
+      "anomaly_z": 0.594
+    },
+    {
+      "video_id": "KEJF8c8EgB4",
+      "upload_date": null,
+      "title": "ইলন মাস্কের সাথে ইউনুসের বৈঠক || কিন্তু মোদির সাথে শুধু সৌজন্য সাক্ষাৎ! Pinaki Bhattacharya",
+      "duration_s": 1252,
+      "view_count": 1600000,
+      "word_count": 2871,
+      "outgroup_rate": 6.27,
+      "mobilization_rate": 3.483,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 1.393,
+      "prediction_rate": 2.786,
+      "claim_to_citation_ratio": 9.0,
+      "anomaly_z": 0.577
+    },
+    {
+      "video_id": "iKSzYN6pY8Q",
+      "upload_date": null,
+      "title": "The Many Evils of Hypocrite Sheikh Mujib || Pinaki Bhattacharya || The Untold",
+      "duration_s": 3402,
+      "view_count": 409000,
+      "word_count": 7727,
+      "outgroup_rate": 4.659,
+      "mobilization_rate": 1.812,
+      "conspiratorial_rate": 2.071,
+      "citation_rate": 1.553,
+      "prediction_rate": 0.259,
+      "claim_to_citation_ratio": 5.667,
+      "anomaly_z": 0.57
+    },
+    {
+      "video_id": "l1qGSNUrMTU",
+      "upload_date": null,
+      "title": "ডাকসুতে শিবিরের ভূমিকম্প! বিএনপি কী শেষ? Pinaki Bhattacharya || The Untold",
+      "duration_s": 822,
+      "view_count": 2400000,
+      "word_count": 1813,
+      "outgroup_rate": 3.309,
+      "mobilization_rate": 6.067,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.0,
+      "prediction_rate": 4.964,
+      "claim_to_citation_ratio": 26.0,
+      "anomaly_z": 0.475
+    },
+    {
+      "video_id": "7EEmryRH8JQ",
+      "upload_date": null,
+      "title": "Is Hasina Held Captive in India? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1353,
+      "view_count": 1500000,
+      "word_count": 3037,
+      "outgroup_rate": 4.281,
+      "mobilization_rate": 2.634,
+      "conspiratorial_rate": 0.988,
+      "citation_rate": 0.659,
+      "prediction_rate": 1.646,
+      "claim_to_citation_ratio": 14.5,
+      "anomaly_z": 0.443
+    },
+    {
+      "video_id": "JwqdtSaO87I",
+      "upload_date": null,
+      "title": "Another revolution is coming to Bangladesh: The smell of 24 in the air || Pinaki Bhattacharya || ...",
+      "duration_s": 1086,
+      "view_count": 1000000,
+      "word_count": 2520,
+      "outgroup_rate": 1.984,
+      "mobilization_rate": 8.73,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.794,
+      "prediction_rate": 0.794,
+      "claim_to_citation_ratio": 14.5,
+      "anomaly_z": 0.375
+    },
+    {
+      "video_id": "uCcKy_WkArM",
+      "upload_date": null,
+      "title": "How to Make Our Military Invincible? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1364,
+      "view_count": 687000,
+      "word_count": 3129,
+      "outgroup_rate": 1.278,
+      "mobilization_rate": 7.99,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.32,
+      "prediction_rate": 0.0,
+      "claim_to_citation_ratio": 29.0,
+      "anomaly_z": 0.338
+    },
+    {
+      "video_id": "xohXOb1evq4",
+      "upload_date": null,
+      "title": "Harassment of Yunus: Who’s Next? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1118,
+      "view_count": 998000,
+      "word_count": 2304,
+      "outgroup_rate": 4.774,
+      "mobilization_rate": 2.17,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.868,
+      "prediction_rate": 0.0,
+      "claim_to_citation_ratio": 8.0,
+      "anomaly_z": 0.229
+    },
+    {
+      "video_id": "rTcprWQhJEY",
+      "upload_date": null,
+      "title": "Is Hasina dead? Pinaki Bhattacharya || The Untold",
+      "duration_s": 1077,
+      "view_count": 2200000,
+      "word_count": 2335,
+      "outgroup_rate": 2.57,
+      "mobilization_rate": 5.139,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 0.428,
+      "prediction_rate": 0.428,
+      "claim_to_citation_ratio": 19.0,
+      "anomaly_z": 0.221
+    },
+    {
+      "video_id": "ydTb3bwqeVY",
+      "upload_date": "20260808",
+      "title": "শেখ হাসিনারে ডিসেম্বরে ফিরাবে কারা? || Pinaki Bhattacharya || The Untold",
+      "duration_s": 909,
+      "view_count": 901382,
+      "word_count": 1802,
+      "outgroup_rate": 2.22,
+      "mobilization_rate": 7.214,
+      "conspiratorial_rate": 0.0,
+      "citation_rate": 1.665,
+      "prediction_rate": 1.665,
+      "claim_to_citation_ratio": 6.667,
+      "anomaly_z": 0.22
+    }
+  ]
+}
