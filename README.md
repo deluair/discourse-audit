@@ -249,15 +249,53 @@ Sen warns in *Chapter 3 (Civilizational Confinement)* and *Chapter 6 (Culture an
 
 ---
 
-## 4. Methodological Rigor, Limitations & Reproducibility
+## 4. Actor Profile, Economic Incentives & Observable Behavioral Analysis: Why Does an Educated Ex-Leftist Do This?
 
-### 4.1 Quality & Anti-False-Positive Controls
+> **Clinical ethics boundary (Goldwater Rule):** This repository makes **no psychiatric or clinical diagnosis** of any living individual. Diagnosing mental illness from YouTube videos is scientifically invalid and undermines empirical research. Instead, this section examines three verifiable drivers: (1) biographical/ideological trajectory, (2) quantitative media-economics profit and loss, and (3) observable, timestamped self-presentation patterns directly verified in `corpus.db`. Full dossier: [`CHARACTER_AND_INCENTIVES_ANALYSIS.md`](cases/pinaki-bhattacharya/reports/CHARACTER_AND_INCENTIVES_ANALYSIS.md).
+
+### 4.1 Why High Education Is Not a Paradox (Sen, 2006)
+Pinaki Bhattacharya (b. 1967, Bogura) holds an **MBBS from Rajshahi Medical College** (former Students' Union General Secretary) and an **Executive MBA from Sorbonne Business School**, began in secular left-wing politics (Bangladesh Student Union / CPB), worked in pharmaceuticals and multinational corporate roles in France, and obtained political asylum in Paris after the 2018 state crackdown. Under Amartya Sen's framework (*Identity and Violence*, Ch. 1–2), high education does not immunize an actor against solitarist mobilization—**identity entrepreneurship is an elite craft**. Historical literacy, narrative framing, and calibrating legal caveats (`VZiG9PYXifI`) make an educated strategist *more* effective at converting complex grievances into binary mobilization.
+
+### 4.2 Quantitative Profit & Loss: The 22.2x Algorithmic Outrage Premium
+
+Annual view trajectories across the 1,203-video catalog (`corpus.db`) show massive sustained scale: **139.7M** views (2022 & earlier) → **184.1M** (2023) → **232.6M** (2024) → **289.9M** (2025 peak) → **194.3M** (2026, Jan 1–Dec 29 across 174 uploads).
+
+A **natural experiment** in adjacent August 2024 uploads (`rows 483–486`) reveals the structural economic trap (**audience capture**, cf. Mullainathan & Shleifer 2005; Gentzkow & Shapiro 2010):
+
+| Catalog Row | Video ID | Framing / Tone | Verified Views | Multiple |
+|---:|---|---|---:|---:|
+| 483 | `2emTj_AsZxI` (`2024-08-31`) | *"Bangladesh: The Path to Reconciliation"* (conciliatory) | **266,188** | 1.0x |
+| 485 | `xhyA1wBhJOA` | Flood-management policy | **419,000** | 1.6x |
+| 486 | `cwOW7zHIrqs` | Looted-asset recovery policy | **538,000** | 2.0x |
+| **484** | **`HUzOh-9PY58`** | ***"Dr. Yunus's Government on the Path to Failure"*** (crisis attack) | **5,900,000** | **22.2x** |
+
+| Balance Sheet | Key Drivers |
+|---|---|
+| **Profits (Gains)** | • **Platform cash flow *(illustrative RPM benchmark, not verified personal income)*:** At 194M–290M annual views (2024–2026) and an illustrative Bangladesh/diaspora blended RPM of `$0.40–$1.20/1k` (subject to partial demonetization on sensitive political clips), gross YouTube ad flow spans roughly **~$78K–$348K/yr**, plus books and cross-platform reach.<br>• **Asymmetric exile power:** Issuing ultimatums to Dhaka leaders from Paris yields immense political leverage with **zero governance accountability** and **zero personal street risk**.<br>• **Counter-stereotypical identity arbitrage:** A Hindu-born, ex-leftist physician validating conservative/anti-India grievances enjoys a rare credibility monopoly no conventional partisan voice can match. |
+| **Losses (Costs & Traps)** | • **Audience-capture lock-in:** Moderating tone collapses reach by 5x–22x, trapping the channel on an escalation treadmill.<br>• **Permanent bridge-burning:** Rotating every domestic institution (AL, Yunus, BNP, Army, secular intelligentsia, Jamaat MPs) into enemies isolates him from any stable domestic coalition.<br>• **Credibility, platform & legal risk:** Rolling falsified deadlines (`56 days`, `Meherpur Dec 16`), factual slips (`26 March` vs. March 24, 1948), coded violence directives (`jfl4rSFwuwA`), and student targeting (`0F8eR-VHQ-Y`) carry long-term reputational and regulatory exposure. |
+
+### 4.3 Four Observable Behavioral Patterns (Verbatim Self-Disclosures in `corpus.db`)
+
+1. **Acute Status Sensitivity & Anti-Elitism Trigger (`PNzbGuxcCMQ`, 2026-12-18, 1.0M views):** After editor Nurul Kabir casually called him `"ছোকরা"`, Bhattacharya devoted a 21-minute broadcast to grading Kabir's university credentials (`"আপনি যে ইন্টেলেকচুয়ালি ইনফেরিয়র আমার চাইতে এটা তো দেখায় দিলাম"`, `@ 14:17`) and explicitly disclosed his trigger (`@ 20:13–20:34`):
+<!-- verify:PNzbGuxcCMQ -->
+> অনেকে গালি দেয় কিন্তু কেউ এলিটিজম দেয় না রাস্তার লোক আইসা গালি দিয়া যায় ওই রাস্তার লোক হইলে ওইডাও কিছু কইতাম না এলিটিজম চুদাইতে আসছে আমি ভইরা দিব একদম এলিট গুলারে
+2. **Grandiose Self-Attribution (`HUzOh-9PY58`, `jk6Y0il5k0Y`, `1jIWH-IqBoU`, `OIrKcEECobU`):** Claims behind-the-scenes role in Aug 5 military restraint plus a `"প্ল্যান সি"` armed struggle with international powers (`HUzOh-9PY58` `@ 08:10`), suggests the Army may fear him (`jk6Y0il5k0Y` `@ 01:24`), claims he can put hundreds of thousands on Dhaka's streets from Paris (`1jIWH-IqBoU` `@ 13:52`), and boasts of `"99% পারফেক্ট"` proprietary global tracking tools (`OIrKcEECobU` `@ 08:06`).
+3. **Explicit Provocation-Seeking for Distribution (`4nR_Nb-CgFs` @ 01:01–01:21):** Complains that *too few* people burned his effigy at Dhaka University and vows to provoke 64 effigy-burnings across 64 districts:
+<!-- verify:4nR_Nb-CgFs -->
+> আমি কালে মাইন্ড করেছি খুবই মাইন্ড করেছি এইজন্য না যে ওরা আমার কুষ্পত্তলিকা জ্বালাইছে মাইন্ড করেছি যে বেশি লোক হয় নাই।
+4. **Permanent Unaccountable Gatekeeper Identity (`DR-mZMKwwNE` @ 11:34):** Explicitly defines his mission as perpetually disrupting authority (`"অনেকে মনে করেন আমি সবার পিছে লাগি সবার পিছে আঙ্গুল দেই ভাই ওইটাই আমার কাজ"`) while declining formal office (`1jIWH-IqBoU` `@ 19:39`).
+
+---
+
+## 5. Methodological Rigor, Limitations & Reproducibility
+
+### 5.1 Quality & Anti-False-Positive Controls
 - **Bengali Nukta Normalization:** Unicode NFC decomposes Bengali nukta characters (`য়`, `ড়`, `ঢ়`), causing silent string-match failures. [`discourse_audit/text_bn.py`](discourse_audit/text_bn.py) normalizes all text and lexicons canonically and enforces strict left/right Bengali word boundaries so short roots never substring-match unrelated words.
 - **Script-Quality Filtering:** 56 older uploads where YouTube applied an English ASR model to Bengali speech (producing garbled English-word artifacts) were automatically detected and excluded via `is_bengali_text()`, preserving only **94 clean Bengali-script transcripts** (both `bn-orig` auto-captions and channel-uploaded Bengali captions stored in YouTube's `en` slot).
 - **ASR Caution:** Auto-caption transcriptions can mishear rapid proper nouns; therefore, no proper-noun spelling discrepancy in auto-captions is ever treated as a factual error unless corroborated by unambiguous spoken context or visual clips.
 - **Contextual Audit of Automated Hits:** Every quoted anomaly in this report was read in full context before citation (excluding literary/non-target hits such as *Hamlet* in `aWeTiGXp6AU`).
 
-### 4.2 Repository Structure & Reproduction
+### 5.2 Repository Structure & Reproduction
 
 ```text
 discourse-audit/
@@ -277,6 +315,7 @@ discourse-audit/
 │   ├── config.json                            # Tracked entities & Bengali analytical lexicons
 │   └── reports/
 │       ├── FORENSIC_ANOMALY_REPORT.md         # Full structured case report
+│       ├── CHARACTER_AND_INCENTIVES_ANALYSIS.md # Biography, P&L incentives & observable behavioral audit
 │       ├── corpus_metrics.json                # Complete quantitative metrics & quarterly tables
 │       └── anomaly_dossier.json               # Timestamped verbatim evidence index
 └── tests/test_pipeline.py                     # Unit tests for normalization, boundaries & subtitle parsers
@@ -296,6 +335,8 @@ uv run python scripts/06_verify_quotes.py --case pinaki-bhattacharya
 
 ### References
 - Sen, Amartya (2006). *Identity and Violence: The Illusion of Destiny*. New York: W. W. Norton & Company.
+- Gentzkow, Matthew & Jesse M. Shapiro (2010). "What Drives Media Slant? Evidence from U.S. Daily Newspapers." *Econometrica* 78(1): 35–71.
+- Mullainathan, Sendhil & Andrei Shleifer (2005). "The Market for News." *American Economic Review* 95(4): 1031–1053.
 - Benesch, Susan et al. (2018/2021). *Dangerous Speech: A Practical Guide*. Dangerous Speech Project.
 - United Nations Office of the High Commissioner for Human Rights (2012). *Rabat Plan of Action on the Prohibition of Advocacy of National, Racial or Religious Hatred that Constitutes Incitement to Discrimination, Hostility or Violence* (A/HRC/22/17/Add.4).
 - Government of Pakistan, Planning Commission (1970). *Reports of the Advisory Panels for the Fourth Five-Year Plan, 1970–75* (Panel of Economists).
