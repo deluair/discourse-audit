@@ -104,7 +104,14 @@ def main() -> None:
         total_checked += c
         all_errors.extend(errs)
 
-    for md in sorted(rep_dir.glob("*.md")):
+    from discourse_audit.db import repo_root
+
+    md_files = sorted(rep_dir.glob("*.md"))
+    readme = repo_root() / "README.md"
+    if readme.exists():
+        md_files.append(readme)
+
+    for md in md_files:
         c, errs = verify_markdown(conn, md)
         total_checked += c
         all_errors.extend(errs)
