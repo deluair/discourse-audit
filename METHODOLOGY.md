@@ -41,5 +41,5 @@ To analyze how mass-reach online political commentators mobilize audiences and i
 ## 3. Bengali Text & ASR Quality Controls
 
 - YouTube auto-captions (`bn-orig`) are normalized with nukta-safe canonical mapping (`normalize_bn`) because Unicode NFC decomposes Bengali nukta characters (`য়`, `ড়`, `ঢ়`).
-- Auto-captions are spot-checked against local Bengali Whisper GPU ASR (`ms5` `whisper-cli` + `ggml-bn-q8.bin`) on a pilot sample to measure Word Error Rate / Character Error Rate and prevent quoting ASR garbles as speaker statements.
+- Auto-captions can optionally be spot-checked against local Bengali Whisper GPU ASR (`whisper.cpp` with a Bengali fine-tuned model) on a pilot sample to measure Word Error Rate / Character Error Rate and prevent quoting ASR garbles as speaker statements.
 - Every verbatim quote cited in a report is verified against both raw transcript segments and (for headline quotes) local Whisper re-transcription.
