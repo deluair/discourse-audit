@@ -54,7 +54,7 @@ This repository tests Sen's framework quantitatively and forensically against on
 | Videos ≥ 3,000,000 views (Maximum) | **23** (**6,200,000**) |
 | Clean Bengali-script transcripts audited (stratified sample) | **94 videos** (**250,503 words**, **5,762** timestamped segments) |
 | Transcribed temporal span | Late 2022 – **2026-12-29** (catalog rows 1–905) |
-| Deterministic quote/timestamp verification (`06_verify_quotes.py`) | **100% PASS (309/309 checks, 0 errors)** |
+| Deterministic quote/timestamp verification (`06_verify_quotes.py`) | **100% PASS (341/341 checks, 0 errors)** |
 
 ### Seven Headline Findings
 
